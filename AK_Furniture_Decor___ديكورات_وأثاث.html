@@ -1,0 +1,2264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AK Furniture Decor — ديكورات وأثاث</title>
+  <!-- Google Fonts: Cairo & Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- QRCode.js CDN with built-in standalone fallback -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            olive: {
+              dark: '#2f482c',
+              mid: '#3f5e3b',
+              accent: '#52734d',
+              light: '#e8ede6',
+              tint: '#f1f4ef'
+            },
+            offwhite: {
+              bg: '#f7f5ef',
+              card: '#ffffff',
+              border: '#eae6da',
+              text: '#1e2a1d'
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            amiri: ['Amiri', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #e6e3d8;
+      color: #1e2a1d;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    /* Mobile App Shell centered on desktop */
+    .app-shell {
+      max-width: 520px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background-color: #f7f5ef;
+      position: relative;
+      box-shadow: 0 20px 60px rgba(30, 42, 29, 0.22);
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 78px;
+    }
+    @media (min-width: 540px) {
+      .app-shell {
+        margin-top: 12px;
+        margin-bottom: 12px;
+        min-height: calc(100vh - 24px);
+        border-radius: 28px;
+        border: 3px solid #2f482c;
+        overflow-x: clip;
+      }
+    }
+    /* Custom Scrollbars */
+    ::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f7f5ef;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #52734d;
+      border-radius: 999px;
+    }
+    /* Strict 3-Column Sub-Category & Product Grids */
+    .grid-3-strict {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    /* Red Ribbon Badge for Fireplaces */
+    .ribbon-new {
+      position: absolute;
+      top: 8px;
+      left: -26px;
+      background: linear-gradient(135deg, #dc2626, #991b1b);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 26px;
+      transform: rotate(-38deg);
+      box-shadow: 0 2px 6px rgba(220, 38, 38, 0.45);
+      letter-spacing: 0.8px;
+      z-index: 10;
+    }
+    /* Pulse badge */
+    @keyframes softPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+    }
+    .badge-pulse {
+      animation: softPulse 2.2s infinite ease-in-out;
+    }
+    /* Smooth view transitions */
+    .fade-in {
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Delicate Script Credit */
+    .script-credit {
+      font-family: 'Amiri', serif;
+      font-style: italic;
+      letter-spacing: 0.3px;
+    }
+    /* QR Canvas styling */
+    #qrContainer img, #qrContainer canvas {
+      margin: 0 auto;
+      border-radius: 12px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mobile App Container -->
+  <div id="appShell" class="app-shell">
+
+    <!-- STICKY TOP APP BAR -->
+    <header class="sticky top-0 z-40 bg-[#2f482c] text-white shadow-md px-3 py-2.5 rounded-b-2xl sm:rounded-t-[24px]">
+      <div class="flex items-center justify-between gap-2">
+        <!-- Brand Logo + Name -->
+        <div onclick="navigateHome()" class="flex items-center gap-2 cursor-pointer select-none">
+          <!-- Custom SVG Emblem -->
+          <div class="w-10 h-10 rounded-xl bg-[#f7f5ef] text-[#2f482c] flex items-center justify-center shadow-inner border border-[#52734d] shrink-0">
+            <svg viewBox="0 0 48 48" class="w-7 h-7" fill="none">
+              <rect x="4" y="4" width="40" height="40" rx="10" stroke="#2f482c" stroke-width="2.5"/>
+              <path d="M13 33L20 14L27 33M15.5 27H24.5" stroke="#2f482c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M29 14V33M29 23.5L36.5 14M31.5 21L37 33" stroke="#52734d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <h1 class="text-sm font-extrabold tracking-wide text-[#f7f5ef]">AK Furniture Decor</h1>
+            <p class="text-[11px] text-[#d5e0d2] font-medium">ديكورات وأثاث راقٍ</p>
+          </div>
+        </div>
+
+        <!-- Quick Actions: Call, WhatsApp, Music, Cart -->
+        <div class="flex items-center gap-1.5">
+          <!-- Direct Call +9613815192 -->
+          <a id="headerCallBtn" href="tel:+9613815192" title="اتصال مباشر +9613815192"
+             class="w-8 h-8 rounded-xl bg-[#3f5e3b] hover:bg-[#52734d] flex items-center justify-center text-white transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+          </a>
+          <!-- Direct WhatsApp +9613815192 -->
+          <a id="headerWaBtn" href="https://wa.me/9613815192" target="_blank" rel="noopener" title="واتساب +9613815192"
+             class="w-8 h-8 rounded-xl bg-emerald-600 hover:bg-emerald-500 flex items-center justify-center text-white transition shadow-sm">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.76.459 3.477 1.332 4.991L2 22l5.184-1.359a9.927 9.927 0 004.847 1.262h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0012.031 2zm5.803 14.242c-.244.688-1.422 1.316-1.969 1.398-.504.076-1.141.108-1.841-.115-.425-.135-.971-.316-1.671-.618-2.94-1.269-4.86-4.234-5.007-4.43-.146-.195-1.195-1.59-1.195-3.033 0-1.443.756-2.152 1.024-2.445.268-.293.586-.366.781-.366.195 0 .391.002.561.01.18.009.421-.068.659.503.244.586.83 2.026.903 2.173.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.308.382-.439.512-.146.146-.299.305-.128.598.171.293.758 1.251 1.628 2.027 1.119.998 2.062 1.307 2.355 1.454.293.146.464.122.635-.073.171-.195.732-.854.927-1.147.195-.293.391-.244.659-.146.268.098 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/>
+            </svg>
+          </a>
+          <!-- Music Controller Button -->
+          <button onclick="toggleMusicDrawer()" id="headerMusicBtn" title="موسيقى هادئة للأقسام"
+                  class="w-8 h-8 rounded-xl bg-[#3f5e3b] hover:bg-[#52734d] flex items-center justify-center text-white transition relative">
+            <svg id="musicIconSvg" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+            </svg>
+            <span id="musicActiveDot" class="hidden absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+          </button>
+          <!-- Cart Button -->
+          <button onclick="openCartView()" class="w-8 h-8 rounded-xl bg-[#f7f5ef] text-[#2f482c] flex items-center justify-center relative font-bold shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+            <span id="cartCountBadge" class="absolute -top-1.5 -right-1.5 bg-red-600 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-extrabold">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Contact Strip & Quick Order Info -->
+      <div class="mt-2 pt-1.5 border-t border-[#3f5e3b] flex items-center justify-between text-[11px] text-[#e8ede6]">
+        <div class="flex items-center gap-1.5">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>للطلب والاستفسار:</span>
+          <a id="topPhoneText" href="https://wa.me/9613815192" target="_blank" class="font-bold underline tracking-wider dir-ltr" dir="ltr">+961 3 815 192</a>
+        </div>
+        <span class="bg-[#3f5e3b] px-2 py-0.5 rounded-full text-[10px]">شراء بالسلة أو طلب فوري</span>
+      </div>
+
+      <!-- Collapsible Ambient Music Mini-Bar -->
+      <div id="musicControlBar" class="hidden mt-2 bg-[#1e2a1d]/90 rounded-xl p-2 border border-[#52734d] text-xs">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <button onclick="toggleAudioPlay()" id="playPauseAudioBtn" class="px-2.5 py-1 rounded-lg bg-[#52734d] text-white font-bold text-[11px] shrink-0">
+              ▶ تشغيل
+            </button>
+            <div class="truncate">
+              <div class="text-[10px] text-amber-300 font-semibold">نغمة القسم الحالية / Ambient Mode</div>
+              <div id="currentMusicTrackName" class="text-[11px] text-white font-bold truncate">الرئيسية — تناغم الزيتون الهادئ</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="toggleAudioMute()" id="muteAudioBtn" class="p-1.5 rounded-lg bg-[#3f5e3b] text-white text-[11px]">🔊</button>
+            <input type="range" id="musicVolumeSlider" min="0" max="100" value="35" oninput="setAudioVolume(this.value)" class="w-14 accent-amber-400 cursor-pointer" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN DYNAMIC VIEWPORT -->
+    <main id="mainContent" class="flex-1 px-3 pt-3 pb-4 space-y-4">
+      <!-- Views are dynamically rendered here -->
+    </main>
+
+    <!-- FOOTER WITH SOCIALS, QR TRIGGER, ADMIN LOCK & DESIGNER CREDIT -->
+    <footer class="mt-auto mx-3 mb-3 bg-[#2f482c] text-[#f7f5ef] rounded-2xl p-4 shadow-md border border-[#3f5e3b]">
+      <div class="flex items-center justify-between border-b border-[#3f5e3b] pb-3 mb-3">
+        <div>
+          <h3 class="font-extrabold text-sm">AK Furniture Decor</h3>
+          <p class="text-[11px] text-[#d5e0d2]">ديكورات وأثاث • تفصيل حسب الطلب</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <!-- QR Code Quick Open -->
+          <button onclick="openQrModal()" class="px-2.5 py-1.5 rounded-xl bg-[#f7f5ef] text-[#2f482c] text-[11px] font-bold flex items-center gap-1 shadow-sm hover:bg-white transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+            </svg>
+            <span>الباركود QR</span>
+          </button>
+          <!-- Admin CMS Lock Button -->
+          <button onclick="openAdminModal()" title="لوحة الإدارة" class="p-2 rounded-xl bg-[#3f5e3b] hover:bg-[#52734d] text-[#f7f5ef] transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Social Links Row: Instagram, WhatsApp (+9613815192), TikTok (@ak.furniture.decor) -->
+      <div class="grid grid-cols-3 gap-2 text-center mb-3">
+        <a id="footerIgLink" href="https://www.instagram.com/ak.furniture.decor" target="_blank" rel="noopener"
+           class="bg-[#3f5e3b] hover:bg-[#52734d] rounded-xl py-2 px-1.5 flex flex-col items-center justify-center gap-1 transition">
+          <svg class="w-4 h-4 text-pink-300" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          <span class="text-[11px] font-bold">إنستغرام</span>
+        </a>
+
+        <a id="footerWaLink" href="https://wa.me/9613815192" target="_blank" rel="noopener"
+           class="bg-[#3f5e3b] hover:bg-[#52734d] rounded-xl py-2 px-1.5 flex flex-col items-center justify-center gap-1 transition">
+          <svg class="w-4 h-4 text-emerald-300" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.76.459 3.477 1.332 4.991L2 22l5.184-1.359a9.927 9.927 0 004.847 1.262h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0012.031 2zm5.803 14.242c-.244.688-1.422 1.316-1.969 1.398-.504.076-1.141.108-1.841-.115-.425-.135-.971-.316-1.671-.618-2.94-1.269-4.86-4.234-5.007-4.43-.146-.195-1.195-1.59-1.195-3.033 0-1.443.756-2.152 1.024-2.445.268-.293.586-.366.781-.366.195 0 .391.002.561.01.18.009.421-.068.659.503.244.586.83 2.026.903 2.173.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.308.382-.439.512-.146.146-.299.305-.128.598.171.293.758 1.251 1.628 2.027 1.119.998 2.062 1.307 2.355 1.454.293.146.464.122.635-.073.171-.195.732-.854.927-1.147.195-.293.391-.244.659-.146.268.098 1.708.805 2.001.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/>
+          </svg>
+          <span class="text-[10px] font-bold" dir="ltr">+9613815192</span>
+        </a>
+
+        <a id="footerTtLink" href="https://www.tiktok.com/@ak.furniture.decor" target="_blank" rel="noopener"
+           class="bg-[#3f5e3b] hover:bg-[#52734d] rounded-xl py-2 px-1.5 flex flex-col items-center justify-center gap-1 transition">
+          <svg class="w-4 h-4 text-cyan-200" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
+          </svg>
+          <span class="text-[10px] font-bold" dir="ltr">@ak.furniture.decor</span>
+        </a>
+      </div>
+
+      <!-- Delicate Script Designer Signature -->
+      <div class="text-center pt-2 border-t border-[#3f5e3b]/80">
+        <p class="script-credit text-[15px] text-[#e8ede6] flex items-center justify-center gap-1.5 flex-wrap">
+          <span>صمم هذه الواجهة</span>
+          <span class="font-bold text-white">حاتم ال غنام :</span>
+          <a href="https://www.instagram.com/hx_go1" target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1 bg-[#3f5e3b] hover:bg-[#52734d] px-2 py-0.5 rounded-full text-amber-200 font-sans not-italic text-xs font-semibold transition">
+            <svg class="w-3.5 h-3.5 text-pink-300" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span dir="ltr">hx_go1</span>
+          </a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- STICKY BOTTOM MOBILE NAVIGATION BAR -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[520px] z-40 bg-white/95 backdrop-blur-md border-t border-[#eae6da] px-2 py-1.5 flex items-center justify-around shadow-[0_-4px_20px_rgba(0,0,0,0.06)] sm:rounded-b-[25px]">
+      <button onclick="navigateHome()" id="navBtnHome" class="nav-tab flex flex-col items-center justify-center py-1 px-2 rounded-xl text-[#2f482c] font-bold">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">الرئيسية</span>
+      </button>
+
+      <button onclick="scrollToCategories()" id="navBtnCats" class="nav-tab flex flex-col items-center justify-center py-1 px-2 rounded-xl text-gray-500 hover:text-[#2f482c]">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">الأقسام</span>
+      </button>
+
+      <button onclick="openVideosView()" id="navBtnVideos" class="nav-tab flex flex-col items-center justify-center py-1 px-2 rounded-xl text-gray-500 hover:text-[#2f482c]">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">فيديوهات</span>
+      </button>
+
+      <button onclick="openQrModal()" id="navBtnQr" class="nav-tab flex flex-col items-center justify-center py-1 px-2 rounded-xl text-gray-500 hover:text-[#2f482c]">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">الباركود</span>
+      </button>
+
+      <button onclick="openCartView()" id="navBtnCart" class="nav-tab flex flex-col items-center justify-center py-1 px-2 rounded-xl text-gray-500 hover:text-[#2f482c] relative">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">السلة</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: FULL-SCREEN IMAGE LIGHTBOX & DIRECT DOWNLOAD     -->
+  <!-- ========================================================= -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-[#f7f5ef] w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl border-2 border-[#2f482c] flex flex-col max-h-[92vh]">
+      <!-- Top Bar with Clear Back Button -->
+      <div class="bg-[#2f482c] text-white px-4 py-3 flex items-center justify-between">
+        <button onclick="closeLightbox()" class="flex items-center gap-1.5 bg-[#3f5e3b] hover:bg-[#52734d] px-3 py-1.5 rounded-xl text-xs font-bold transition">
+          <span>→</span>
+          <span>رجوع / Back</span>
+        </button>
+        <span id="lbCodeBadge" class="bg-amber-400 text-[#1e2a1d] text-xs font-extrabold px-2.5 py-1 rounded-full">AK-001</span>
+      </div>
+
+      <!-- High-Res Image Preview -->
+      <div class="relative bg-[#1e2a1d] flex items-center justify-center overflow-hidden min-h-[260px] max-h-[48vh]">
+        <img id="lbImage" src="" alt="Preview" class="w-full h-full object-contain max-h-[48vh]" />
+      </div>
+
+      <!-- Details & Action Buttons -->
+      <div class="p-4 space-y-3 overflow-y-auto">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <p id="lbCategory" class="text-[11px] font-bold text-[#52734d]">القسم</p>
+            <h3 id="lbTitle" class="text-base font-extrabold text-[#1e2a1d]">اسم المنتج</h3>
+          </div>
+          <span id="lbPrice" class="bg-[#e8ede6] text-[#2f482c] font-extrabold text-xs px-3 py-1.5 rounded-xl shrink-0">حسب القياس</span>
+        </div>
+
+        <p id="lbDesc" class="text-xs text-gray-600 leading-relaxed">تفاصيل التصميم والخامات عالية الجودة من AK Furniture Decor.</p>
+
+        <!-- Primary Action Grid -->
+        <div class="grid grid-cols-2 gap-2 pt-1">
+          <!-- Direct Image Download -->
+          <button onclick="downloadLightboxImage()" class="bg-[#2f482c] hover:bg-[#3f5e3b] text-white py-2.5 px-3 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 shadow transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+            <span>تحميل الصورة</span>
+          </button>
+
+          <!-- Add to Cart -->
+          <button onclick="addLightboxItemToCart()" class="bg-[#e8ede6] hover:bg-[#d7e0d4] text-[#2f482c] border border-[#52734d] py-2.5 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+            </svg>
+            <span>أضف إلى السلة</span>
+          </button>
+        </div>
+
+        <!-- Instant Single-Item WhatsApp Checkout -->
+        <button onclick="orderSingleItemWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 px-4 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 shadow-md transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.76.459 3.477 1.332 4.991L2 22l5.184-1.359a9.927 9.927 0 004.847 1.262h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0012.031 2z"/>
+          </svg>
+          <span>طلب هذا المنتج مباشرة عبر واتساب (+9613815192)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: REAL 100% SCANNABLE QR CODE GENERATOR & UPDATER  -->
+  <!-- ========================================================= -->
+  <div id="qrModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-[#f7f5ef] w-full max-w-[440px] rounded-3xl overflow-hidden shadow-2xl border-2 border-[#2f482c]">
+      <div class="bg-[#2f482c] text-white px-4 py-3 flex items-center justify-between">
+        <button onclick="closeQrModal()" class="flex items-center gap-1 bg-[#3f5e3b] px-3 py-1 rounded-xl text-xs font-bold">
+          <span>→</span>
+          <span>رجوع</span>
+        </button>
+        <h3 class="text-sm font-extrabold">باركود الموقع الحقيقي • Real QR</h3>
+      </div>
+
+      <div class="p-5 text-center space-y-4">
+        <p class="text-xs text-gray-600">امسح الرمز بكاميرا الهاتف لفتح موقع <strong class="text-[#2f482c]">AK Furniture Decor</strong> مباشرة:</p>
+
+        <!-- Scannable QR Display Box -->
+        <div class="bg-white p-4 rounded-2xl border-2 border-[#2f482c] inline-block shadow-inner">
+          <div id="qrContainer" class="w-[210px] h-[210px] flex items-center justify-center mx-auto"></div>
+          <p class="mt-2 text-[11px] font-extrabold text-[#2f482c] tracking-wide">AK FURNITURE DECOR</p>
+        </div>
+
+        <!-- Live URL Editor so the QR remains 100% functional for any custom domain -->
+        <div class="text-right space-y-1.5 bg-white p-3 rounded-2xl border border-[#eae6da]">
+          <label class="text-[11px] font-bold text-[#2f482c] block">رابط الموقع المرتبط بالباركود (قابل للتعديل الفوري):</label>
+          <div class="flex gap-1.5">
+            <input type="url" id="qrUrlInput" dir="ltr" placeholder="https://akfurnituredecor.com"
+                   class="flex-1 text-xs px-3 py-2 rounded-xl border border-[#eae6da] bg-[#f7f5ef] focus:outline-none focus:border-[#2f482c]" />
+            <button onclick="updateQrUrl()" class="bg-[#2f482c] hover:bg-[#3f5e3b] text-white px-3 py-2 rounded-xl text-xs font-bold shrink-0">
+              تحديث QR
+            </button>
+          </div>
+          <p id="qrStatusText" class="text-[10px] text-emerald-700 font-semibold">✓ الباركود نشط ومرتبط بالرابط بنجاح 100%</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="downloadQrCodePng()" class="bg-[#2f482c] hover:bg-[#3f5e3b] text-white py-2.5 rounded-xl text-xs font-bold shadow">
+            ⬇ تحميل الباركود PNG
+          </button>
+          <button onclick="copyQrLink()" class="bg-[#e8ede6] text-[#2f482c] border border-[#52734d] py-2.5 rounded-xl text-xs font-bold">
+            📋 نسخ الرابط
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: ADMIN CONTROL PANEL (abokarim34 / abukarim667)   -->
+  <!-- ========================================================= -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="bg-[#f7f5ef] w-full max-w-[490px] rounded-3xl overflow-hidden shadow-2xl border-2 border-[#2f482c] flex flex-col max-h-[92vh]">
+      <div class="bg-[#2f482c] text-white px-4 py-3 flex items-center justify-between">
+        <button onclick="closeAdminModal()" class="flex items-center gap-1 bg-[#3f5e3b] px-3 py-1 rounded-xl text-xs font-bold">
+          <span>→</span>
+          <span>رجوع</span>
+        </button>
+        <h3 class="text-sm font-extrabold">لوحة إدارة المتجر • Admin CMS</h3>
+      </div>
+
+      <!-- Login Screen -->
+      <div id="adminLoginBox" class="p-5 space-y-3 overflow-y-auto">
+        <div class="text-center mb-2">
+          <div class="w-12 h-12 rounded-2xl bg-[#2f482c] text-white flex items-center justify-center mx-auto mb-2 font-extrabold text-lg">AK</div>
+          <h4 class="font-extrabold text-sm text-[#1e2a1d]">تسجيل دخول الإدارة</h4>
+          <p class="text-[11px] text-gray-500">أدخل اسم المستخدم وكلمة المرور ورمز الأمان</p>
+        </div>
+
+        <div>
+          <label class="text-xs font-bold text-[#2f482c] block mb-1">اسم المستخدم / Username</label>
+          <input type="text" id="adminUserInput" dir="ltr" placeholder="Username" class="w-full px-3 py-2 rounded-xl border border-[#eae6da] bg-white text-sm" />
+        </div>
+        <div>
+          <label class="text-xs font-bold text-[#2f482c] block mb-1">كلمة المرور / Password</label>
+          <input type="password" id="adminPassInput" dir="ltr" placeholder="Password" class="w-full px-3 py-2 rounded-xl border border-[#eae6da] bg-white text-sm" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="text-xs font-bold text-[#2f482c] block mb-1">رمز التحقق 1 (PIN 1)</label>
+            <input type="password" id="adminPin1Input" dir="ltr" maxlength="4" placeholder="••••" class="w-full px-3 py-2 rounded-xl border border-[#eae6da] bg-white text-sm text-center tracking-widest" />
+          </div>
+          <div>
+            <label class="text-xs font-bold text-[#2f482c] block mb-1">رمز التحقق 2 (PIN 2)</label>
+            <input type="password" id="adminPin2Input" dir="ltr" maxlength="4" placeholder="••••" class="w-full px-3 py-2 rounded-xl border border-[#eae6da] bg-white text-sm text-center tracking-widest" />
+          </div>
+        </div>
+        <p id="adminLoginError" class="hidden text-xs text-red-600 font-bold text-center">بيانات الدخول أو الرموز غير صحيحة!</p>
+        <button onclick="authenticateAdmin()" class="w-full bg-[#2f482c] hover:bg-[#3f5e3b] text-white py-3 rounded-xl text-xs font-extrabold shadow-md">
+          دخول لوحة التحكم
+        </button>
+      </div>
+
+      <!-- Authenticated CMS Workspace -->
+      <div id="adminWorkspace" class="hidden p-4 space-y-4 overflow-y-auto text-xs">
+        <!-- Export Standalone HTML Banner -->
+        <div class="bg-[#2f482c] text-white p-3 rounded-2xl flex items-center justify-between gap-2">
+          <div>
+            <p class="font-extrabold text-xs">تصدير نسخة مستقلة للموقع</p>
+            <p class="text-[10px] text-[#d5e0d2]">حفظ كافة التعديلات في ملف index.html جاهز</p>
+          </div>
+          <button onclick="exportStandaloneHtml()" class="bg-amber-400 hover:bg-amber-300 text-[#1e2a1d] px-3 py-2 rounded-xl font-extrabold text-[11px] shrink-0 shadow">
+            ⬇ تصدير index.html
+          </button>
+        </div>
+
+        <!-- Add Product Form -->
+        <div class="bg-white p-3 rounded-2xl border border-[#eae6da] space-y-2.5">
+          <h4 class="font-extrabold text-[#2f482c] text-sm border-b pb-1.5">+ إضافة منتج جديد للأقسام</h4>
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="font-bold block mb-1">القسم الرئيسي</label>
+              <select id="cmsCatSelect" class="w-full p-2 rounded-xl border bg-[#f7f5ef]"></select>
+            </div>
+            <div>
+              <label class="font-bold block mb-1">السعر / الملاحظة</label>
+              <input type="text" id="cmsProdPrice" placeholder="مثال: 450$ أو حسب القياس" class="w-full p-2 rounded-xl border bg-[#f7f5ef]" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" id="cmsProdTitleAr" placeholder="اسم المنتج بالعربية" class="w-full p-2 rounded-xl border bg-[#f7f5ef]" />
+            <input type="text" id="cmsProdTitleEn" placeholder="Product Title (EN)" dir="ltr" class="w-full p-2 rounded-xl border bg-[#f7f5ef]" />
+          </div>
+          <div>
+            <label class="font-bold block mb-1">رابط الصورة أو رفع صورة من الجهاز</label>
+            <input type="text" id="cmsProdImgUrl" dir="ltr" placeholder="https://..." class="w-full p-2 rounded-xl border bg-[#f7f5ef] mb-1.5" />
+            <input type="file" id="cmsProdImgFile" accept="image/*" onchange="handleCmsImageUpload(event)" class="w-full text-[11px]" />
+          </div>
+          <button onclick="cmsAddProduct()" class="w-full bg-[#3f5e3b] hover:bg-[#2f482c] text-white py-2.5 rounded-xl font-extrabold">
+            حفظ وإضافة المنتج
+          </button>
+        </div>
+
+        <!-- Add Video with Audio Form -->
+        <div class="bg-white p-3 rounded-2xl border border-[#eae6da] space-y-2">
+          <h4 class="font-extrabold text-[#2f482c] text-sm border-b pb-1.5">+ إضافة فيديو بالصوت للمعرض</h4>
+          <input type="text" id="cmsVideoTitle" placeholder="عنوان الفيديو (مثال: جولة في صالة العرض)" class="w-full p-2 rounded-xl border bg-[#f7f5ef]" />
+          <input type="url" id="cmsVideoUrl" dir="ltr" placeholder="رابط فيديو MP4 مباشر (https://...mp4)" class="w-full p-2 rounded-xl border bg-[#f7f5ef]" />
+          <button onclick="cmsAddVideo()" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white py-2 rounded-xl font-extrabold">
+            إضافة الفيديو
+          </button>
+        </div>
+
+        <!-- Quick Manage Existing Items -->
+        <div class="bg-white p-3 rounded-2xl border border-[#eae6da] space-y-2">
+          <div class="flex items-center justify-between">
+            <h4 class="font-extrabold text-[#2f482c] text-sm">إدارة المنتجات المضافة</h4>
+            <button onclick="resetStoreToDefaults()" class="text-red-600 underline text-[11px] font-bold">استعادة الافتراضي</button>
+          </div>
+          <div id="cmsProductList" class="max-h-44 overflow-y-auto space-y-1.5 divide-y"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBox" class="hidden fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-[#1e2a1d] text-white px-4 py-2.5 rounded-2xl shadow-xl border border-[#52734d] text-xs font-bold flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastText">تمت العملية بنجاح</span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION LOGIC & DATA ENGINE                           -->
+  <!-- ========================================================= -->
+  <script>
+    /* -----------------------------------------------------------
+       1. INITIAL STATE & STORE CONFIGURATION
+    ----------------------------------------------------------- */
+    const DEFAULT_STATE = {
+      phone: '+9613815192',
+      whatsapp: '9613815192',
+      instagram: 'https://www.instagram.com/ak.furniture.decor',
+      tiktok: 'https://www.tiktok.com/@ak.furniture.decor',
+      qrUrl: (window.location.href && window.location.href.startsWith('http')) ? window.location.href : 'https://akfurnituredecor.com',
+      heroSlides: [
+        { titleAr: 'تصاميم غرف نوم مودرن وكلاسيك', titleEn: 'Modern & Classic Bedrooms', img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'صالونات فاخرة بأجود الأقمشة', titleEn: 'Luxury Living Salons', img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'ديكورات شاشة بلازما وبديل الرخام', titleEn: 'TV Wall & Marble Decor', img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'مطابخ عصرية بتشطيبات STARWOOD', titleEn: 'Contemporary Kitchens', img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'غرف سفرة ملكية وعصرية', titleEn: 'Royal & Modern Dining Rooms', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'مداخل شقق فندقية مضاءة', titleEn: 'Illuminated Apartment Entrances', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'حراتيق ومدافئ ديكور حديثة', titleEn: 'Modern Decorative Fireplaces', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'غرف ولادي وبناتي بألوان مبهجة', titleEn: 'Kids & Youth Bedrooms', img: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'طاولات وسط وخدمة رخام وخشب', titleEn: 'Center & Side Tables', img: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'تفصيل حسب الطلب والقياسات', titleEn: 'Custom Bespoke Furniture', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'تشكيلة ألواح خشب GIZIR & PORTAKAL', titleEn: 'GIZIR & PORTAKAL Wood Panels', img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'أفخم أنواع المخمل والكتان والنبك', titleEn: 'Premium Velvet, Linen & Nubuck', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'غرف ماستر بتفاصيل خشبية دافئة', titleEn: 'Warm Wood Master Suites', img: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'ديكورات جدارية وبديل الخشب PVC/SPC', titleEn: 'PVC & SPC Wall Cladding', img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'أطقم جلوس زاوية مريحة', titleEn: 'Corner Sectional Sofas', img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'خزائن ملابس ذكية ومقسمة', titleEn: 'Smart Walk-In Wardrobes', img: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'ألواح Stone Veneer الحجرية الطبيعية', titleEn: 'Natural Stone Veneer Sheets', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'طاولات سفرة 6 و8 و10 كراسي', titleEn: '6, 8 & 10 Seater Dining Sets', img: 'https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'مغاسل وديكورات حمامات مقاومة للرطوبة', titleEn: 'Moisture-Resistant Vanity Units', img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80' },
+        { titleAr: 'جودة التنفيذ ودقة التسليم من AK', titleEn: 'AK Craftsmanship & Delivery', img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80' }
+      ],
+      videos: [
+        {
+          id: 'vid-1',
+          title: 'تشكيلة غرف النوم والصالونات الحديثة — AK Furniture Decor',
+          url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+          duration: '0:15'
+        },
+        {
+          id: 'vid-2',
+          title: 'ديكورات شاشات وحراتيق مودرن مع إضاءة مخفية',
+          url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+          duration: '0:15'
+        }
+      ],
+      customProducts: []
+    };
+
+    /* -----------------------------------------------------------
+       2. 12 MAIN CATEGORIES & SUB-CATEGORIES DEFINITION
+    ----------------------------------------------------------- */
+    const CATEGORIES = [
+      {
+        id: 'bedrooms',
+        titleAr: 'غرف نوم',
+        titleEn: 'Bedrooms',
+        icon: '🛏️',
+        cover: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=500&q=75',
+        musicScale: [261.63, 293.66, 329.63, 392.00, 440.00], // C Major Pentatonic (Warm & Peaceful)
+        musicName: 'غرف نوم — سكينة الليل الهادئة',
+        subs: [
+          { id: 'master', titleAr: 'غرف ماستر', titleEn: 'Master', icon: '👑' },
+          { id: 'wardrobes', titleAr: 'خزائن سحاب', titleEn: 'Wardrobes', icon: '🚪' },
+          { id: 'dressers', titleAr: 'تسريحات وكومود', titleEn: 'Dressers', icon: '🪞' }
+        ]
+      },
+      {
+        id: 'kids',
+        titleAr: 'غرف ولادي',
+        titleEn: 'Kids Rooms',
+        icon: '🧸',
+        cover: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=500&q=75',
+        musicScale: [293.66, 329.63, 369.99, 440.00, 493.88], // D Major Pentatonic (Bright & Gentle)
+        musicName: 'غرف ولادي — ألحان الطفولة الناعمة',
+        subs: [
+          { id: 'bunk', titleAr: 'تخوت طابقين', titleEn: 'Bunk Beds', icon: '🪜' },
+          { id: 'study', titleAr: 'مكاتب دراسة', titleEn: 'Study Desks', icon: '📚' },
+          { id: 'girls', titleAr: 'غرف بناتي', titleEn: 'Girls Sets', icon: '🎀' }
+        ]
+      },
+      {
+        id: 'tv',
+        titleAr: 'ديكور شاشة',
+        titleEn: 'TV Wall Decor',
+        icon: '📺',
+        cover: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=500&q=75',
+        musicScale: [220.00, 261.63, 329.63, 392.00, 493.88], // A Minor 9th Ambient
+        musicName: 'ديكور شاشة — تناغم السينما المنزلية',
+        subs: [
+          { id: 'marble_tv', titleAr: 'بديل الرخام', titleEn: 'Marble Wall', icon: '🏛️' },
+          { id: 'wood_slats', titleAr: 'بديل الخشب', titleEn: 'Wood Slats', icon: '🪵' },
+          { id: 'floating_tv', titleAr: 'مكتبات معلقة', titleEn: 'Floating Units', icon: '✨' }
+        ]
+      },
+      {
+        id: 'entrances',
+        titleAr: 'مداخل شقق',
+        titleEn: 'Apartment Entrances',
+        icon: '🚪',
+        cover: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=500&q=75',
+        musicScale: [246.94, 293.66, 369.99, 440.00, 554.37],
+        musicName: 'مداخل شقق — ترحيب راقٍ',
+        subs: [
+          { id: 'consoles', titleAr: 'كونسول ومرايا', titleEn: 'Consoles', icon: '🪞' },
+          { id: 'shoe_racks', titleAr: 'خزائن أحذية', titleEn: 'Shoe Cabinets', icon: '👞' },
+          { id: 'partitions', titleAr: 'قواطع ديكور', titleEn: 'Partitions', icon: '格子' }
+        ]
+      },
+      {
+        id: 'salons',
+        titleAr: 'صالونات',
+        titleEn: 'Living Rooms & Salons',
+        icon: '🛋️',
+        cover: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=75',
+        musicScale: [196.00, 246.94, 293.66, 369.99, 440.00], // G Lydian Calm
+        musicName: 'صالونات — فخامة الضيافة',
+        subs: [
+          { id: 'modern_sofa', titleAr: 'أطقم مودرن', titleEn: 'Modern Sofas', icon: '🛋️' },
+          { id: 'corner_sofa', titleAr: 'كنب زاوية L', titleEn: 'Sectionals', icon: '📐' },
+          { id: 'bergere', titleAr: 'كراسي بيرجير', titleEn: 'Accent Chairs', icon: '🪑' }
+        ]
+      },
+      {
+        id: 'dining',
+        titleAr: 'غرف سفره',
+        titleEn: 'Dining Rooms',
+        icon: '🍽️',
+        cover: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=500&q=75',
+        musicScale: [261.63, 329.63, 392.00, 493.88, 587.33],
+        musicName: 'غرف سفرة — أمسيات دافئة',
+        subs: [
+          { id: 'dining_6', titleAr: 'سفرة 6 كراسي', titleEn: '6 Seaters', icon: '🍽️' },
+          { id: 'dining_8', titleAr: 'سفرة 8-10 كراسي', titleEn: '8-10 Seaters', icon: '🥂' },
+          { id: 'buffet', titleAr: 'بوفيه ونيش', titleEn: 'Buffets', icon: '🗄️' }
+        ]
+      },
+      {
+        id: 'custom',
+        titleAr: 'اطلب تصميمك الخاص',
+        titleEn: 'Custom Design',
+        icon: '✏️',
+        badge: 'NEW',
+        badgeColor: 'bg-emerald-600',
+        cover: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=500&q=75',
+        musicScale: [220.00, 277.18, 329.63, 415.30, 493.88],
+        musicName: 'تصميمك الخاص — إلهام وإبداع',
+        subs: [
+          { id: 'measure', titleAr: 'رفع قياسات', titleEn: 'Dimensions', icon: '📏' },
+          { id: 'upload_ref', titleAr: 'إرفاق صورة', titleEn: 'Photo Ref', icon: '📷' },
+          { id: '3d_plan', titleAr: 'استشارة تنفيذ', titleEn: 'Consultation', icon: '🛠️' }
+        ]
+      },
+      {
+        id: 'kitchens',
+        titleAr: 'مطابخ',
+        titleEn: 'Kitchens',
+        icon: '🍳',
+        cover: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=500&q=75',
+        musicScale: [174.61, 220.00, 261.63, 329.63, 392.00], // F Major 9th
+        musicName: 'مطابخ — إشراقة الصباح',
+        subs: [
+          { id: 'acrylic_k', titleAr: 'مطابخ أكريليك', titleEn: 'Acrylic', icon: '✨' },
+          { id: 'wood_k', titleAr: 'مطابخ خشب', titleEn: 'Wood Finish', icon: '🪵' },
+          { id: 'island_k', titleAr: 'جزيرة مطبخ', titleEn: 'Kitchen Island', icon: '🏝️' }
+        ]
+      },
+      {
+        id: 'tables',
+        titleAr: 'طاولات',
+        titleEn: 'Tables',
+        icon: '🪑',
+        cover: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=500&q=75',
+        musicScale: [293.66, 349.23, 440.00, 523.25, 659.25],
+        musicName: 'طاولات — بساطة وأناقة',
+        subs: [
+          { id: 'center_t', titleAr: 'طاولات وسط', titleEn: 'Center Tables', icon: '⭕' },
+          { id: 'service_t', titleAr: 'طاولات خدمة', titleEn: 'Nesting Tables', icon: '☕' },
+          { id: 'marble_t', titleAr: 'طاولات رخام', titleEn: 'Marble Top', icon: '💎' }
+        ]
+      },
+      {
+        id: 'fireplaces',
+        titleAr: 'حراتيق',
+        titleEn: 'Fireplaces',
+        icon: '🔥',
+        ribbon: 'NEW',
+        cover: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=75',
+        musicScale: [164.81, 196.00, 246.94, 293.66, 369.99], // E Minor 9th Cozy Hearth
+        musicName: 'حراتيق — دفء الموقد الهادئ',
+        subs: [
+          { id: 'steam_fp', titleAr: 'حراتيق بخار 3D', titleEn: '3D Vapor', icon: '💨' },
+          { id: 'electric_fp', titleAr: 'حراتيق كهربائية', titleEn: 'Electric LED', icon: '🔥' },
+          { id: 'marble_fp', titleAr: 'ديكور مدفأة رخام', titleEn: 'Marble Mantle', icon: '🏛️' }
+        ]
+      },
+      {
+        id: 'wood_colors',
+        titleAr: 'ألوان الخشب',
+        titleEn: 'Wood Colors',
+        icon: '🪵',
+        cover: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=75',
+        musicScale: [196.00, 220.00, 261.63, 329.63, 392.00],
+        musicName: 'ألوان الخشب — طبيعة الغابات',
+        subs: [
+          { id: 'starwood', titleAr: 'STARWOOD', titleEn: 'Starwood Panels', icon: '⭐' },
+          { id: 'gizir', titleAr: 'GIZIR', titleEn: 'Gizir Gloss/Matte', icon: '💎' },
+          { id: 'portakal', titleAr: 'PORTAKAL', titleEn: 'Portakal Collection', icon: '🟠' },
+          { id: 'hijazi', titleAr: 'كتالوجات Hijazi Wood', titleEn: 'Hijazi Catalogs', icon: '📖' },
+          { id: 'pvc_wood', titleAr: 'بديل الخشب PVC', titleEn: 'PVC Wood Alt', icon: '🪵' },
+          { id: 'spc_wood', titleAr: 'بديل الخشب SPC', titleEn: 'SPC Wood Alt', icon: '🛡️' },
+          { id: 'stone_veneer', titleAr: 'ألوان Stone Veneer', titleEn: 'Stone Veneer', icon: '🪨' },
+          { id: 'spc_panels', titleAr: 'ألوان ألواح SPC', titleEn: 'SPC Wall Boards', icon: '🧱' },
+          { id: 'marble_alt', titleAr: 'ألوان بديل الرخام', titleEn: 'Marble Alt UV', icon: '🏛️' },
+          { id: 'chipboard_alt', titleAr: 'ألوان بديل الشيبورد', titleEn: 'Chipboard Alt', icon: '📐' },
+          { id: 'wood_200', titleAr: 'معرض 200 عينة خشب', titleEn: '200 Wood Swatches', icon: '🖼️' }
+        ]
+      },
+      {
+        id: 'fabrics',
+        titleAr: 'القماش',
+        titleEn: 'Fabrics',
+        icon: '🧵',
+        cover: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=500&q=75',
+        musicScale: [246.94, 293.66, 329.63, 440.00, 493.88],
+        musicName: 'القماش — نعومة الملمس',
+        subs: [
+          { id: 'terry', titleAr: 'منشفة / بوكليه', titleEn: 'Terry / Bouclé', icon: '🐑' },
+          { id: 'fur', titleAr: 'فرو', titleEn: 'Faux Fur', icon: '☁️' },
+          { id: 'linen', titleAr: 'كتان', titleEn: 'Linen', icon: '🌾' },
+          { id: 'velvet', titleAr: 'مخمل', titleEn: 'Velvet', icon: '✨' },
+          { id: 'nubuck', titleAr: 'النبك', titleEn: 'Nubuck Leather', icon: '🧥' },
+          { id: 'fabric_200', titleAr: 'معرض 200 عينة قماش', titleEn: '200 Fabric Swatches', icon: '🎨' }
+        ]
+      }
+    ];
+
+    /* -----------------------------------------------------------
+       3. CURATED PRODUCT CATALOG (6+ ITEMS PER CATEGORY FOR 3-COL GRID)
+    ----------------------------------------------------------- */
+    const BASE_PRODUCTS = [
+      // Bedrooms
+      { id: 'BD-101', cat: 'bedrooms', sub: 'master', titleAr: 'غرفة نوم ماستر زيتوني وعاجي', titleEn: 'Olive & Ivory Master Set', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80', desc: 'سرير منجد بقماش كتان فاخر مع كومودينو وخزانة سحاب خشب سنديان.' },
+      { id: 'BD-102', cat: 'bedrooms', sub: 'master', titleAr: 'سرير مودرن بإضاءة LED مخفية', titleEn: 'LED Floating Platform Bed', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80', desc: 'تصميم أوروبي مريح مع ظهر مبطن بالمخمل الناعم.' },
+      { id: 'BD-103', cat: 'bedrooms', sub: 'wardrobes', titleAr: 'خزانة ملابس زجاج فيميه وخشب', titleEn: 'Smoked Glass Wardrobe', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=600&q=80', desc: 'تقسيم داخلي ذكي مع إضاءة حساسة للحركة وأبواب هيدروليك.' },
+      { id: 'BD-104', cat: 'bedrooms', sub: 'dressers', titleAr: 'تسريحة مودرن مع مرآة دائرية', titleEn: 'Round Mirror Vanity', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80', desc: 'أدراج مخفية بتشطيب STARWOOD المقاوم للخدش.' },
+      { id: 'BD-105', cat: 'bedrooms', sub: 'master', titleAr: 'طقم غرفة نوم جوز تركي', titleEn: 'Turkish Walnut Suite', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80', desc: 'خشب طبيعي معالج مع تفاصيل نحاسية أنيقة.' },
+      { id: 'BD-106', cat: 'bedrooms', sub: 'wardrobes', titleAr: 'غرفة تبديل ملابس مفتوحة', titleEn: 'Open Walk-In Closet', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=80', desc: 'تفصيل كامل حسب أبعاد الغرفة بألوان متعددة.' },
+
+      // Kids
+      { id: 'KD-201', cat: 'kids', sub: 'bunk', titleAr: 'تخت طابقين مع أدراج تخزين', titleEn: 'Storage Bunk Bed', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=80', desc: 'آمن ومتين للأطفال مع سلم أدراج عملي وألوان هادئة.' },
+      { id: 'KD-202', cat: 'kids', sub: 'study', titleAr: 'مكتب دراسة مزدوج مع مكتبة', titleEn: 'Dual Study Desk Unit', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80', desc: 'تصميم مريح للدراسة وتنظيم الكتب والحاسوب.' },
+      { id: 'KD-203', cat: 'kids', sub: 'girls', titleAr: 'غرفة بناتي باستيل وأوف وايت', titleEn: 'Pastel & Off-White Room', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80', desc: 'ألوان ناعمة وطلاء صحي صديق للبيئة.' },
+      { id: 'KD-204', cat: 'kids', sub: 'bunk', titleAr: 'غرفة شبابية سريرين منفصلين', titleEn: 'Twin Youth Bedroom', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80', desc: 'تناسق خشب البلوط الفاتح مع الأخضر الزيتي.' },
+      { id: 'KD-205', cat: 'kids', sub: 'study', titleAr: 'وحدة ألعاب وكتب جدارية', titleEn: 'Kids Wall Organizer', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=600&q=80', desc: 'زوايا دائرية آمنة ومفصلات إغلاق هادئ.' },
+      { id: 'KD-206', cat: 'kids', sub: 'girls', titleAr: 'سرير كوخ خشبي مونتيسوري', titleEn: 'Montessori House Bed', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80', desc: 'تصميم عصري محبوب للأطفال.' },
+
+      // TV Wall Decor
+      { id: 'TV-301', cat: 'tv', sub: 'marble_tv', titleAr: 'ديكور شاشة بديل الرخام وخشب', titleEn: 'Marble & Wood TV Feature', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80', desc: 'لوح بديل رخام UV لامع مع شرائح بديل الخشب وإضاءة وورم.' },
+      { id: 'TV-302', cat: 'tv', sub: 'wood_slats', titleAr: 'مكتبة بلازما شرائح SPC طولية', titleEn: 'Vertical SPC Slats Wall', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=600&q=80', desc: 'عازل للصوت ومقاوم للرطوبة مع رفوف مخفية.' },
+      { id: 'TV-303', cat: 'tv', sub: 'floating_tv', titleAr: 'طاولة شاشة معلقة مودرن', titleEn: 'Floating Media Console', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80', desc: 'إخفاء كامل للأسلاك مع أدراج ضغط.' },
+      { id: 'TV-304', cat: 'tv', sub: 'marble_tv', titleAr: 'جدارية تلفاز حجر Stone Veneer', titleEn: 'Stone Veneer TV Wall', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80', desc: 'قشرة حجر طبيعي خفيفة الوزن وفائقة الفخامة.' },
+      { id: 'TV-305', cat: 'tv', sub: 'floating_tv', titleAr: 'ديكور شاشة مع مدفأة سفلية', titleEn: 'TV & Fireplace Combo Wall', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80', desc: 'تصميم متكامل يجمع التلفاز والحرتوق في جدار واحد.' },
+      { id: 'TV-306', cat: 'tv', sub: 'wood_slats', titleAr: 'مكتبة جدارية كاملة للصالون', titleEn: 'Full Salon Media Library', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80', desc: 'مساحات عرض للديكورات والتحف مع سبوتات LED.' },
+
+      // Entrances
+      { id: 'EN-401', cat: 'entrances', sub: 'consoles', titleAr: 'مدخل شقة كونسول رخام ومرايا', titleEn: 'Marble & Mirror Foyer', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80', desc: 'مرآة طولية بإضاءة خلفية مع كونسول خشب وستانلس.' },
+      { id: 'EN-402', cat: 'entrances', sub: 'shoe_racks', titleAr: 'خزانة أحذية مخفية ومقعد جلوس', titleEn: 'Entryway Bench & Shoe Unit', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=600&q=80', desc: 'تستوعب 24 زوج أحذية مع علاقة معاطف أنيقة.' },
+      { id: 'EN-403', cat: 'entrances', sub: 'partitions', titleAr: 'قاطع خشبي CNC لمدخل الصالون', titleEn: 'CNC Wooden Room Divider', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80', desc: 'يفصل المدخل عن الصالون بأسلوب عصري مفتوح.' },
+      { id: 'EN-404', cat: 'entrances', sub: 'consoles', titleAr: 'ديكور مدخل شرائح خشب ومرايا برونز', titleEn: 'Bronze Mirror Entrance', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80', desc: 'يعطي اتساعاً وفخامة لأي مدخل.' },
+      { id: 'EN-405', cat: 'entrances', sub: 'shoe_racks', titleAr: 'خزانة مدخل سحاب رفيعة', titleEn: 'Slim Foyer Cabinet', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=600&q=80', desc: 'مثالية للممرات الضيقة بعمق 25 سم فقط.' },
+      { id: 'EN-406', cat: 'entrances', sub: 'partitions', titleAr: 'كونسول معلق أبيض وبلوط', titleEn: 'Oak & White Floating Console', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80', desc: 'تشطيب عالي الدقة مع إضاءة ترحيبية.' },
+
+      // Salons
+      { id: 'SL-501', cat: 'salons', sub: 'modern_sofa', titleAr: 'طقم صالون ملكي زيتوني وأوف وايت', titleEn: 'Olive & Off-White Salon Set', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80', desc: 'هيكل خشب زان أحمر مع إسفنج عالي الكثافة وقماش بوكليه.' },
+      { id: 'SL-502', cat: 'salons', sub: 'corner_sofa', titleAr: 'كنب زاوية L مودرن مريح', titleEn: 'Luxury L-Shape Sectional', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=600&q=80', desc: 'وسائد ريش ناعمة وقماش كتان مقاوم للبقع.' },
+      { id: 'SL-503', cat: 'salons', sub: 'bergere', titleAr: 'طقم كراسي بيرجير مخمل ناعم', titleEn: 'Velvet Accent Bergere Pair', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80', desc: 'قواعد خشب صلب مع خياطة يدوية متقنة.' },
+      { id: 'SL-504', cat: 'salons', sub: 'modern_sofa', titleAr: 'صالون نيو كلاسيك مطعم بالخشب', titleEn: 'Neo-Classic Wood Trim Sofa', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=600&q=80', desc: 'يجمع بين الأصالة والراحة العصرية.' },
+      { id: 'SL-505', cat: 'salons', sub: 'corner_sofa', titleAr: 'جلسة معيشة عائلية واسعة', titleEn: 'Family Lounge Sofa Set', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80', desc: 'تفصيل حسب مساحة الصالة واللون المطلوب.' },
+      { id: 'SL-506', cat: 'salons', sub: 'bergere', titleAr: 'أريكة تشيسترفيلد جلد النبك', titleEn: 'Nubuck Chesterfield Sofa', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=600&q=80', desc: 'جلد نبك فاخر مقاوم للخدوش وسهل التنظيف.' },
+
+      // Dining Rooms
+      { id: 'DN-601', cat: 'dining', sub: 'dining_8', titleAr: 'غرفة سفرة 8 كراسي سطح رخام', titleEn: '8-Seater Marble Dining Set', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=600&q=80', desc: 'قاعدة هندسية خشب زان مع كراسي منجدة بالمخمل.' },
+      { id: 'DN-602', cat: 'dining', sub: 'dining_6', titleAr: 'طاولة سفرة مودرن 6 كراسي', titleEn: '6-Seater Oak Dining Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=600&q=80', desc: 'خشب بلوط طبيعي بتشطيب مطفي دافئ.' },
+      { id: 'DN-603', cat: 'dining', sub: 'buffet', titleAr: 'بوفيه سفرة مودرن مع مرآة', titleEn: 'Modern Sideboard Buffet', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80', desc: 'تخزين واسع لأدوات الضيافة مع واجهة محززة.' },
+      { id: 'DN-604', cat: 'dining', sub: 'dining_8', titleAr: 'سفرة ملكية 10 كراسي', titleEn: '10-Seater Grand Dining', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80', desc: 'مثالية للصالات الكبيرة والمناسبات.' },
+      { id: 'DN-605', cat: 'dining', sub: 'dining_6', titleAr: 'طاولة طعام دائرية قاعدة مخروطية', titleEn: 'Round Pedestal Dining Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80', desc: 'توفر مساحة حركة ممتازة وأناقة ملفتة.' },
+      { id: 'DN-606', cat: 'dining', sub: 'buffet', titleAr: 'خزانة عرض كريستال مضاءة', titleEn: 'Illuminated Glass Curio', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80', desc: 'زجاج مقسى مع رفوف مضاءة.' },
+
+      // Kitchens
+      { id: 'KT-701', cat: 'kitchens', sub: 'acrylic_k', titleAr: 'مطبخ أكريليك زيتوني وأوف وايت', titleEn: 'Olive & Off-White Kitchen', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=80', desc: 'ألواح GIZIR مقاومة للرطوبة والحرارة مع مفصلات Blum.' },
+      { id: 'KT-702', cat: 'kitchens', sub: 'island_k', titleAr: 'مطبخ أمريكي مع جزيرة رخام', titleEn: 'Marble Island Open Kitchen', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80', desc: 'تصميم عملي واسع مع كراسي بار وإضاءة معلقة.' },
+      { id: 'KT-703', cat: 'kitchens', sub: 'wood_k', titleAr: 'مطبخ خشب STARWOOD دافئ', titleEn: 'Warm Wood Grain Kitchen', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=600&q=80', desc: 'توزيع ذكي للأجهزة الكهربائية وسلات التخزين.' },
+      { id: 'KT-704', cat: 'kitchens', sub: 'acrylic_k', titleAr: 'مطبخ مودرن بدون مقابض (Gola)', titleEn: 'Handleless Gola Kitchen', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80', desc: 'خطوط انسيابية نظيفة وسهلة التنظيف.' },
+      { id: 'KT-705', cat: 'kitchens', sub: 'wood_k', titleAr: 'مطبخ نيو كلاسيك بولي لاك', titleEn: 'Neo-Classic Polylac Kitchen', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=600&q=80', desc: 'واجهات محفورة بدقة عالية ومقاومة للبخار.' },
+      { id: 'KT-706', cat: 'kitchens', sub: 'island_k', titleAr: 'خزائن مؤونة سحاب ذكية', titleEn: 'Pull-Out Pantry System', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=600&q=80', desc: 'استغلال أقصى للمساحات والزوايا.' },
+
+      // Tables
+      { id: 'TB-801', cat: 'tables', sub: 'center_t', titleAr: 'طاولة وسط دائرية رخام وخشب', titleEn: 'Round Marble & Wood Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80', desc: 'تصميم عصري مزدوج يناسب الصالونات الحديثة.' },
+      { id: 'TB-802', cat: 'tables', sub: 'service_t', titleAr: 'طقم طاولات خدمة متداخلة (3 قطع)', titleEn: '3-Piece Nesting Side Tables', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=600&q=80', desc: 'خفيفة الوزن وسهلة التحريك للضيافة.' },
+      { id: 'TB-803', cat: 'tables', sub: 'marble_t', titleAr: 'طاولة وسط مستطيلة مع أدراج', titleEn: 'Storage Coffee Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=600&q=80', desc: 'سطح مقاوم للخدش مع مساحة تخزين عملية.' },
+      { id: 'TB-804', cat: 'tables', sub: 'service_t', titleAr: 'طاولة جانبية حرف C للكنب', titleEn: 'C-Shape Sofa Side Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1581539250439-c96689b516dd?auto=format&fit=crop&w=600&q=80', desc: 'تدخل تحت الكنبة لراحة تامة أثناء القهوة أو العمل.' },
+      { id: 'TB-805', cat: 'tables', sub: 'marble_t', titleAr: 'طاولة وسط ترافرتين طبيعي', titleEn: 'Travertine Stone Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80', desc: 'قطعة فنية فاخرة لغرف المعيشة.' },
+      { id: 'TB-806', cat: 'tables', sub: 'center_t', titleAr: 'طاولة خشب سنديان صلب', titleEn: 'Solid Oak Coffee Table', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=600&q=80', desc: 'متانة عالية وتشطيب طبيعي دافئ.' },
+
+      // Fireplaces (حراتيق - NEW)
+      { id: 'FP-901', cat: 'fireplaces', sub: 'steam_fp', titleAr: 'حرتوق بخار الماء 3D لهب واقعي', titleEn: '3D Water Vapor Fireplace', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80', desc: 'آمن 100% بدون حرارة خطرة مع لهب ثلاثي الأبعاد وتحكم ريموت.' },
+      { id: 'FP-902', cat: 'fireplaces', sub: 'electric_fp', titleAr: 'مدفأة كهربائية جدارية 180 سم', titleEn: '180cm Wall Electric Hearth', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80', desc: 'إضاءة LED متعددة الألوان مع نظام تدفئة اختياري.' },
+      { id: 'FP-903', cat: 'fireplaces', sub: 'marble_fp', titleAr: 'ديكور حرتوق مع بديل الرخام', titleEn: 'Marble Cladding Fireplace', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80', desc: 'تصميم متكامل للصالون يجمع الفخامة والدفء.' },
+      { id: 'FP-904', cat: 'fireplaces', sub: 'steam_fp', titleAr: 'حرتوق زاوية زجاجي مزدوج', titleEn: 'Corner Glass 3D Fireplace', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80', desc: 'رؤية بانورامية للهب من جهتين.' },
+      { id: 'FP-905', cat: 'fireplaces', sub: 'electric_fp', titleAr: 'مدفأة كلاسيك إطار خشب محفور', titleEn: 'Classic Carved Wood Mantle', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80', desc: 'تفصيل حسب القياس باللون الأبيض أو الجوزي.' },
+      { id: 'FP-906', cat: 'fireplaces', sub: 'marble_fp', titleAr: 'وحدة مدفأة وتلفاز متكاملة', titleEn: 'Integrated Hearth & TV Wall', price: 'حسب القياس', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80', desc: 'أحدث صيحات الديكور الداخلي لعام 2026.' },
+
+      // Wood Colors Featured Panels
+      { id: 'WD-1001', cat: 'wood_colors', sub: 'starwood', titleAr: 'ألواح STARWOOD سنديان طبيعي', titleEn: 'STARWOOD Natural Oak', price: 'عينة / لوح', img: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80', desc: 'ألواح ميلامين وMDF عالية الكثافة من STARWOOD.' },
+      { id: 'WD-1002', cat: 'wood_colors', sub: 'gizir', titleAr: 'ألواح GIZIR لامع ومطفي', titleEn: 'GIZIR Acrylic & Matte', price: 'عينة / لوح', img: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=600&q=80', desc: 'مقاومة عالية للخدش وبصمات الأصابع.' },
+      { id: 'WD-1003', cat: 'wood_colors', sub: 'portakal', titleAr: 'تشكيلة PORTAKAL الحديثة', titleEn: 'PORTAKAL Wood Collection', price: 'عينة / لوح', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80', desc: 'ألوان عصرية للمطابخ وغرف النوم.' },
+      { id: 'WD-1004', cat: 'wood_colors', sub: 'hijazi', titleAr: 'كتالوجات Hijazi Wood الكاملة', titleEn: 'Hijazi Wood Catalogs', price: 'عينة / لوح', img: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=600&q=80', desc: 'أرقى تشكيلات الخشب والقشرة المعتمدة.' },
+      { id: 'WD-1005', cat: 'wood_colors', sub: 'pvc_wood', titleAr: 'بديل الخشب PVC للجدران', titleEn: 'PVC Fluted Wall Panels', price: 'بالمتر / اللوح', img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80', desc: 'سهل التركيب ومقاوم للماء والحشرات.' },
+      { id: 'WD-1006', cat: 'wood_colors', sub: 'spc_wood', titleAr: 'بديل الخشب SPC المقاوم للصدمات', titleEn: 'Heavy-Duty SPC Wood Alt', price: 'بالمتر / اللوح', img: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80', desc: 'صلابة فائقة مع ملمس خشبي واقعي.' },
+      { id: 'WD-1007', cat: 'wood_colors', sub: 'stone_veneer', titleAr: 'ألوان Stone Veneer حجر طبيعي', titleEn: 'Flexible Stone Veneer', price: 'بالمتر / اللوح', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80', desc: 'قشرة حجر طبيعي مرنة للجدران والأعمدة.' },
+      { id: 'WD-1008', cat: 'wood_colors', sub: 'spc_panels', titleAr: 'ألوان ألواح SPC الجدارية', titleEn: 'SPC Waterproof Wall Sheets', price: 'بالمتر / اللوح', img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80', desc: 'مثالية للحمامات والمطابخ والمداخل.' },
+      { id: 'WD-1009', cat: 'wood_colors', sub: 'marble_alt', titleAr: 'ألوان بديل الرخام UV', titleEn: 'UV Marble Alternative Sheets', price: 'باللوح', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=600&q=80', desc: 'عروق رخامية طبيعية بلمعة كريستالية.' },
+      { id: 'WD-1010', cat: 'wood_colors', sub: 'chipboard_alt', titleAr: 'ألوان بديل الشيبورد', titleEn: 'Chipboard Alternative Boards', price: 'باللوح', img: 'https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80', desc: 'خفيف الوزن ومتين للديكورات الداخلية.' },
+
+      // Fabrics Featured
+      { id: 'FB-1101', cat: 'fabrics', sub: 'terry', titleAr: 'قماش منشفة / بوكليه سويسري', titleEn: 'Swiss Bouclé / Terry Fabric', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80', desc: 'ملمس ناعم دافئ مثالي للكنب المودرن والكراسي.' },
+      { id: 'FB-1102', cat: 'fabrics', sub: 'fur', titleAr: 'قماش فرو ناعم للوسائد والكنب', titleEn: 'Plush Faux Fur Textile', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=600&q=80', desc: 'كثافة عالية ومقاوم للوبر.' },
+      { id: 'FB-1103', cat: 'fabrics', sub: 'linen', titleAr: 'قماش كتان طبيعي معالج', titleEn: 'Treated Natural Linen', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80', desc: 'مقاوم للسوائل وسهل التنظيف بألوان ترابية.' },
+      { id: 'FB-1104', cat: 'fabrics', sub: 'velvet', titleAr: 'قماش مخمل إيطالي مطفي', titleEn: 'Italian Matte Velvet', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=600&q=80', desc: 'نعومة فائقة وثبات لوني عالي.' },
+      { id: 'FB-1105', cat: 'fabrics', sub: 'nubuck', titleAr: 'قماش النبك المقاوم للخدش', titleEn: 'Anti-Scratch Nubuck', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=600&q=80', desc: 'مظهر الجلد الطبيعي مع تهوية وراحة القماش.' },
+      { id: 'FB-1106', cat: 'fabrics', sub: 'velvet', titleAr: 'مخمل مضلع كوردروي حديث', titleEn: 'Modern Ribbed Corduroy', price: 'بالمتر', img: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80', desc: 'خيار مثالي لأطقم الجلوس العصرية.' }
+    ];
+
+    /* -----------------------------------------------------------
+       4. PROCEDURAL 200 WOOD SWATCHES & 200 FABRIC SWATCHES ALBUMS
+    ----------------------------------------------------------- */
+    const WOOD_BRANDS = ['STARWOOD', 'GIZIR', 'PORTAKAL', 'Hijazi Wood', 'PVC Wood', 'SPC Wood', 'Stone Veneer', 'SPC Panel', 'بديل الرخام', 'بديل الشيبورد'];
+    const WOOD_NAMES = ['سنديان ملكي', 'جوز تركي', 'بلوط أبيض', 'تيك آسيوي', 'أبانوس داكن', 'رمادي دخاني', 'كشمير مطفي', 'رخام كرارا', 'حجر أردواز', 'خشب زيتوني', 'بندق دافئ', 'عاجي كلاسيك'];
+    const WOOD_PALETTES = [
+      ['#c9a679', '#8c6239'], ['#6e472b', '#3d2514'], ['#dfd3c3', '#b8a68e'], ['#9c6f44', '#5c3d20'],
+      ['#4a4643', '#262422'], ['#8e8b82', '#5c5952'], ['#d6cbbd', '#a89b8c'], ['#f2efe9', '#c9c4b9'],
+      ['#6b7068', '#3e423c'], ['#556b4e', '#2f482c'], ['#b5835a', '#7a5230'], ['#e6dec8', '#bfb397']
+    ];
+
+    const FABRIC_TYPES = [
+      { key: 'terry', ar: 'منشفة / بوكليه', en: 'Terry / Bouclé' },
+      { key: 'fur', ar: 'فرو ناعم', en: 'Plush Fur' },
+      { key: 'linen', ar: 'كتان فاخر', en: 'Fine Linen' },
+      { key: 'velvet', ar: 'مخمل ملكي', en: 'Royal Velvet' },
+      { key: 'nubuck', ar: 'جلد النبك', en: 'Nubuck' }
+    ];
+    const FABRIC_COLORS = [
+      { ar: 'أخضر زيتي', hex1: '#3f5e3b', hex2: '#2f482c' },
+      { ar: 'أوف وايت', hex1: '#f5f2eb', hex2: '#ded9cc' },
+      { ar: 'بيج رملي', hex1: '#d8cbb8', hex2: '#b5a48b' },
+      { ar: 'رمادي لؤلؤي', hex1: '#b8b8b8', hex2: '#8a8a8a' },
+      { ar: 'أنثراسيت', hex1: '#4a4e4d', hex2: '#2b2e2d' },
+      { ar: 'جملي دافئ', hex1: '#b87d4b', hex2: '#87572e' },
+      { ar: 'كحلي عميق', hex1: '#2c3e50', hex2: '#1a252f' },
+      { ar: 'تيراكوتا', hex1: '#b85d43', hex2: '#853c27' },
+      { ar: 'موكا', hex1: '#7a6354', hex2: '#524035' },
+      { ar: 'عشبي فاتح', hex1: '#8fa687', hex2: '#637a5c' }
+    ];
+
+    // Generate high-resolution realistic SVG Data URI for Wood or Fabric Swatch
+    function buildSwatchDataUrl(type, index) {
+      const code = type === 'wood' ? `W-${String(index + 1).padStart(3, '0')}` : `F-${String(index + 1).padStart(3, '0')}`;
+      if (type === 'wood') {
+        const pal = WOOD_PALETTES[index % WOOD_PALETTES.length];
+        const brand = WOOD_BRANDS[index % WOOD_BRANDS.length];
+        const name = WOOD_NAMES[index % WOOD_NAMES.length];
+        const grainShift = (index * 17) % 60;
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${pal[0]}"/>
+              <stop offset="100%" stop-color="${pal[1]}"/>
+            </linearGradient>
+          </defs>
+          <rect width="500" height="500" fill="url(#g)"/>
+          <g opacity="0.22" stroke="#1e1610" fill="none" stroke-width="2.5">
+            <path d="M0 ${40+grainShift} Q 250 ${10+grainShift}, 500 ${45+grainShift}"/>
+            <path d="M0 ${110+grainShift} Q 250 ${145+grainShift}, 500 ${105+grainShift}"/>
+            <path d="M0 ${190+grainShift} Q 250 ${160+grainShift}, 500 ${200+grainShift}"/>
+            <path d="M0 ${270+grainShift} Q 250 ${310+grainShift}, 500 ${265+grainShift}"/>
+            <path d="M0 ${350+grainShift} Q 250 ${320+grainShift}, 500 ${360+grainShift}"/>
+            <path d="M0 ${430+grainShift} Q 250 ${460+grainShift}, 500 ${425+grainShift}"/>
+          </g>
+          <rect x="24" y="24" width="130" height="40" rx="10" fill="rgba(47,72,44,0.88)"/>
+          <text x="89" y="50" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#f7f5ef" text-anchor="middle">${code}</text>
+          <rect x="24" y="410" width="452" height="66" rx="14" fill="rgba(30,42,29,0.78)"/>
+          <text x="250" y="440" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#ffffff" text-anchor="middle">${brand} • ${name}</text>
+          <text x="250" y="464" font-family="Arial, sans-serif" font-size="14" fill="#d5e0d2" text-anchor="middle">AK Furniture Decor — Wood Swatch Library</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      } else {
+        const fType = FABRIC_TYPES[index % FABRIC_TYPES.length];
+        const fCol = FABRIC_COLORS[Math.floor(index / 2) % FABRIC_COLORS.length];
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+          <defs>
+            <pattern id="weave" width="16" height="16" patternUnits="userSpaceOnUse">
+              <rect width="16" height="16" fill="${fCol.hex1}"/>
+              <path d="M0 0h8v8H0zM8 8h8v8H8z" fill="${fCol.hex2}" opacity="0.32"/>
+              <path d="M0 8h16M8 0v16" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="500" height="500" fill="url(#weave)"/>
+          <rect x="24" y="24" width="130" height="40" rx="10" fill="rgba(47,72,44,0.9)"/>
+          <text x="89" y="50" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#f7f5ef" text-anchor="middle">${code}</text>
+          <rect x="24" y="410" width="452" height="66" rx="14" fill="rgba(30,42,29,0.82)"/>
+          <text x="250" y="440" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#ffffff" text-anchor="middle">${fType.ar} — ${fCol.ar}</text>
+          <text x="250" y="464" font-family="Arial, sans-serif" font-size="14" fill="#d5e0d2" text-anchor="middle">AK Furniture Decor • ${fType.en}</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      }
+    }
+
+    const WOOD_200_SWATCHES = Array.from({ length: 200 }, (_, i) => {
+      const code = `W-${String(i + 1).padStart(3, '0')}`;
+      const brand = WOOD_BRANDS[i % WOOD_BRANDS.length];
+      const name = WOOD_NAMES[i % WOOD_NAMES.length];
+      return {
+        id: code,
+        cat: 'wood_colors',
+        sub: 'wood_200',
+        brand,
+        titleAr: `${brand} — ${name}`,
+        titleEn: `${brand} Swatch ${code}`,
+        price: 'عينة كتالوج',
+        desc: `عينة خشب رقم ${code} من تشكيلة ${brand} المعتمدة لدى AK Furniture Decor.`,
+        getImg: () => buildSwatchDataUrl('wood', i)
+      };
+    });
+
+    const FABRIC_200_SWATCHES = Array.from({ length: 200 }, (_, i) => {
+      const code = `F-${String(i + 1).padStart(3, '0')}`;
+      const fType = FABRIC_TYPES[i % FABRIC_TYPES.length];
+      const fCol = FABRIC_COLORS[Math.floor(i / 2) % FABRIC_COLORS.length];
+      return {
+        id: code,
+        cat: 'fabrics',
+        sub: fType.key,
+        fabricType: fType.key,
+        titleAr: `${fType.ar} (${fCol.ar})`,
+        titleEn: `${fType.en} Swatch ${code}`,
+        price: 'عينة قماش',
+        desc: `عينة قماش رقم ${code} — نوع ${fType.ar} بلون ${fCol.ar} عالي المتانة.`,
+        getImg: () => buildSwatchDataUrl('fabric', i)
+      };
+    });
+
+    /* -----------------------------------------------------------
+       5. STATE PERSISTENCE (LOCALSTORAGE) & CART
+    ----------------------------------------------------------- */
+    let appState = JSON.parse(localStorage.getItem('ak_furniture_state_v1') || 'null') || structuredClone(DEFAULT_STATE);
+    let cart = JSON.parse(localStorage.getItem('ak_furniture_cart_v1') || '[]');
+    let currentView = { name: 'home', catId: null, subId: null };
+    let heroIndex = 0;
+    let heroInterval = null;
+    let activeLightboxItem = null;
+    let cmsUploadedImageBase64 = '';
+    let customDesignImagePreview = '';
+
+    function saveState() {
+      try {
+        localStorage.setItem('ak_furniture_state_v1', JSON.stringify(appState));
+      } catch (e) {
+        console.warn('Storage quota warning:', e);
+      }
+    }
+
+    function saveCart() {
+      localStorage.setItem('ak_furniture_cart_v1', JSON.stringify(cart));
+      updateCartBadge();
+    }
+
+    function updateCartBadge() {
+      const total = cart.reduce((acc, item) => acc + item.qty, 0);
+      const badge = document.getElementById('cartCountBadge');
+      if (badge) badge.textContent = total;
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastText').textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => box.classList.add('hidden'), 2600);
+    }
+
+    function getAllProducts() {
+      return [...appState.customProducts, ...BASE_PRODUCTS];
+    }
+
+    /* -----------------------------------------------------------
+       6. PER-CATEGORY AMBIENT MUSIC SYNTHESIZER (WEB AUDIO API)
+    ----------------------------------------------------------- */
+    const AmbientMusic = {
+      ctx: null,
+      isPlaying: false,
+      isMuted: false,
+      volume: 0.35,
+      timer: null,
+      step: 0,
+      currentScale: [261.63, 293.66, 329.63, 392.00, 440.00],
+      trackLabel: 'الرئيسية — تناغم الزيتون الهادئ',
+
+      init() {
+        if (!this.ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+      },
+
+      setCategoryTheme(catId) {
+        if (!catId || catId === 'home') {
+          this.currentScale = [261.63, 293.66, 329.63, 392.00, 440.00];
+          this.trackLabel = 'الرئيسية — تناغم الزيتون الهادئ';
+        } else {
+          const cat = CATEGORIES.find(c => c.id === catId);
+          if (cat) {
+            this.currentScale = cat.musicScale;
+            this.trackLabel = cat.musicName;
+          }
+        }
+        const labelEl = document.getElementById('currentMusicTrackName');
+        if (labelEl) labelEl.textContent = this.trackLabel;
+      },
+
+      playNote() {
+        if (!this.isPlaying || this.isMuted) return;
+        this.init();
+        if (!this.ctx) return;
+        if (this.ctx.state === 'suspended') this.ctx.resume();
+
+        const now = this.ctx.currentTime;
+        const freq = this.currentScale[this.step % this.currentScale.length];
+        this.step++;
+
+        // Gentle warm sine + triangle harmonic pad
+        const osc = this.ctx.createOscillator();
+        const subOsc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        subOsc.type = 'triangle';
+        subOsc.frequency.setValueAtTime(freq * 0.5, now);
+
+        const peakGain = Math.max(0.001, this.volume * 0.14);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(peakGain, now + 0.6);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.6);
+
+        osc.connect(gain);
+        subOsc.connect(gain);
+        gain.connect(this.ctx.destination);
+
+        osc.start(now);
+        subOsc.start(now);
+        osc.stop(now + 2.7);
+        subOsc.stop(now + 2.7);
+      },
+
+      start() {
+        this.init();
+        if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume();
+        if (this.isPlaying) return;
+        this.isPlaying = true;
+        this.updateUI();
+        this.playNote();
+        this.timer = setInterval(() => this.playNote(), 1900);
+      },
+
+      stop() {
+        this.isPlaying = false;
+        clearInterval(this.timer);
+        this.updateUI();
+      },
+
+      toggle() {
+        if (this.isPlaying) this.stop();
+        else this.start();
+      },
+
+      updateUI() {
+        const btn = document.getElementById('playPauseAudioBtn');
+        const dot = document.getElementById('musicActiveDot');
+        if (btn) btn.textContent = this.isPlaying ? '⏸ إيقاف مؤقت' : '▶ تشغيل';
+        if (dot) dot.classList.toggle('hidden', !this.isPlaying);
+      }
+    };
+
+    function toggleMusicDrawer() {
+      const bar = document.getElementById('musicControlBar');
+      bar.classList.toggle('hidden');
+      if (!AmbientMusic.isPlaying && !bar.classList.contains('hidden')) {
+        AmbientMusic.start();
+      }
+    }
+    function toggleAudioPlay() { AmbientMusic.toggle(); }
+    function toggleAudioMute() {
+      AmbientMusic.isMuted = !AmbientMusic.isMuted;
+      document.getElementById('muteAudioBtn').textContent = AmbientMusic.isMuted ? '🔇' : '🔊';
+    }
+    function setAudioVolume(val) {
+      AmbientMusic.volume = Number(val) / 100;
+    }
+
+    /* -----------------------------------------------------------
+       7. NAVIGATION & VIEWS RENDERER
+    ----------------------------------------------------------- */
+    function setActiveNav(tabId) {
+      document.querySelectorAll('.nav-tab').forEach(b => {
+        b.classList.remove('text-[#2f482c]', 'font-bold', 'bg-[#e8ede6]');
+        b.classList.add('text-gray-500');
+      });
+      const active = document.getElementById(tabId);
+      if (active) {
+        active.classList.remove('text-gray-500');
+        active.classList.add('text-[#2f482c]', 'font-bold', 'bg-[#e8ede6]');
+      }
+    }
+
+    function navigateHome() {
+      currentView = { name: 'home', catId: null, subId: null };
+      AmbientMusic.setCategoryTheme('home');
+      setActiveNav('navBtnHome');
+      renderHomeView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function scrollToCategories() {
+      if (currentView.name !== 'home') {
+        navigateHome();
+      }
+      setActiveNav('navBtnCats');
+      setTimeout(() => {
+        const el = document.getElementById('categoriesSection');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 60);
+    }
+
+    function openCategory(catId, subId = null) {
+      currentView = { name: 'category', catId, subId };
+      AmbientMusic.setCategoryTheme(catId);
+      setActiveNav('navBtnCats');
+      renderCategoryView(catId, subId);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openVideosView() {
+      currentView = { name: 'videos', catId: null, subId: null };
+      setActiveNav('navBtnVideos');
+      renderVideosView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openCartView() {
+      currentView = { name: 'cart', catId: null, subId: null };
+      setActiveNav('navBtnCart');
+      renderCartView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* -----------------------------------------------------------
+       8. HOME VIEW (20-SLIDE CAROUSEL + 12 MAIN CATEGORIES)
+    ----------------------------------------------------------- */
+    function renderHomeView() {
+      const main = document.getElementById('mainContent');
+      const slides = appState.heroSlides;
+
+      main.innerHTML = `
+        <div class="fade-in space-y-4">
+          <!-- 20-SLIDE HERO CAROUSEL -->
+          <section class="relative rounded-3xl overflow-hidden shadow-lg border-2 border-[#2f482c] bg-[#1e2a1d] h-[225px] sm:h-[250px]">
+            <img id="heroSlideImg" src="${slides[heroIndex].img}" alt="AK Furniture"
+                 onerror="this.src='https://placehold.co/800x450/2f482c/f7f5ef?text=AK+Furniture+Decor'"
+                 class="w-full h-full object-cover transition-all duration-700 opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1e2a1d] via-[#1e2a1d]/30 to-transparent"></div>
+
+            <!-- Embedded Brand Logo Overlay on Slider -->
+            <div class="absolute top-3 right-3 bg-[#f7f5ef]/95 backdrop-blur-sm px-2.5 py-1 rounded-xl flex items-center gap-1.5 shadow border border-[#2f482c]">
+              <span class="w-5 h-5 rounded-md bg-[#2f482c] text-white text-[10px] font-extrabold flex items-center justify-center">AK</span>
+              <span class="text-[10px] font-extrabold text-[#2f482c]">AK Furniture Decor</span>
+            </div>
+
+            <!-- Slide Counter (1 / 20) -->
+            <div id="heroCounter" class="absolute top-3 left-3 bg-[#2f482c]/90 text-white text-[10px] font-bold px-2.5 py-1 rounded-full">
+              ${heroIndex + 1} / ${slides.length}
+            </div>
+
+            <!-- Prev / Next Arrows -->
+            <button onclick="prevHeroSlide()" aria-label="السابق"
+                    class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-[#2f482c] flex items-center justify-center font-extrabold shadow">
+              ›
+            </button>
+            <button onclick="nextHeroSlide()" aria-label="التالي"
+                    class="absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 hover:bg-white text-[#2f482c] flex items-center justify-center font-extrabold shadow">
+              ‹
+            </button>
+
+            <!-- Slide Caption & Dots -->
+            <div class="absolute bottom-2.5 inset-x-3 text-white">
+              <p id="heroTitleEn" class="text-[10px] text-amber-300 font-bold tracking-wider uppercase">${slides[heroIndex].titleEn}</p>
+              <h2 id="heroTitleAr" class="text-sm sm:text-base font-extrabold leading-snug">${slides[heroIndex].titleAr}</h2>
+              <div id="heroDots" class="flex items-center justify-center gap-1 mt-1.5 flex-wrap">
+                ${slides.map((_, idx) => `
+                  <button onclick="goToHeroSlide(${idx})" class="h-1.5 rounded-full transition-all ${idx === heroIndex ? 'w-4 bg-amber-400' : 'w-1.5 bg-white/50'}"></button>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- QUICK SEARCH BAR -->
+          <div class="bg-white rounded-2xl p-2 border border-[#eae6da] shadow-sm flex items-center gap-2">
+            <svg class="w-4 h-4 text-[#52734d] mr-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+            <input type="text" id="globalSearchInput" onkeyup="handleGlobalSearch(this.value)"
+                   placeholder="ابحث عن غرفة نوم، حراتيق، STARWOOD، مخمل..."
+                   class="w-full text-xs bg-transparent focus:outline-none text-[#1e2a1d]" />
+          </div>
+          <div id="globalSearchResults" class="hidden space-y-2"></div>
+
+          <!-- 12 MAIN CATEGORIES SECTION -->
+          <section id="categoriesSection" class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 class="text-base font-extrabold text-[#2f482c]">الأقسام الرئيسية • Main Categories</h2>
+                <p class="text-[11px] text-gray-500">اختر القسم لاستعراض التصاميم والكتالوجات والأسعار</p>
+              </div>
+              <span class="bg-[#e8ede6] text-[#2f482c] text-[10px] font-extrabold px-2.5 py-1 rounded-full">12 قسم</span>
+            </div>
+
+            <!-- 3-Column Category Cards Grid -->
+            <div class="grid-3-strict">
+              ${CATEGORIES.map(cat => `
+                <button onclick="openCategory('${cat.id}')"
+                        class="group relative bg-white rounded-2xl overflow-hidden border border-[#eae6da] hover:border-[#2f482c] shadow-sm hover:shadow-md transition flex flex-col text-center">
+                  ${cat.ribbon ? `<div class="ribbon-new">${cat.ribbon}</div>` : ''}
+                  ${cat.badge ? `<span class="absolute top-1.5 left-1.5 z-10 ${cat.badgeColor} text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full badge-pulse shadow">${cat.badge}</span>` : ''}
+                  <div class="relative h-24 w-full overflow-hidden bg-[#e8ede6]">
+                    <img src="${cat.cover}" alt="${cat.titleAr}"
+                         onerror="this.src='https://placehold.co/300x200/3f5e3b/f7f5ef?text=${encodeURIComponent(cat.titleEn)}'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"></div>
+                    <span class="absolute bottom-1 right-1.5 text-base drop-shadow">${cat.icon}</span>
+                  </div>
+                  <div class="p-2 flex-1 flex flex-col justify-center">
+                    <h3 class="text-[11px] font-extrabold text-[#1e2a1d] leading-tight line-clamp-1">${cat.titleAr}</h3>
+                    <p class="text-[9px] text-[#52734d] font-semibold mt-0.5 line-clamp-1" dir="ltr">${cat.titleEn}</p>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- FEATURED OFFERS PREVIEW (3-PER-ROW GRID) -->
+          <section class="space-y-2 pt-1">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-extrabold text-[#2f482c]">أحدث العروض المختارة • Featured Offers</h3>
+              <button onclick="openCategory('custom')" class="text-[11px] font-bold text-emerald-700 underline">+ اطلب تصميمك</button>
+            </div>
+            <div class="grid-3-strict">
+              ${getAllProducts().slice(0, 6).map(p => renderProductCard(p)).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+
+      startHeroAutoplay();
+    }
+
+    function startHeroAutoplay() {
+      clearInterval(heroInterval);
+      heroInterval = setInterval(() => {
+        if (currentView.name === 'home') nextHeroSlide();
+      }, 3600);
+    }
+
+    function updateHeroDom() {
+      const slide = appState.heroSlides[heroIndex];
+      const img = document.getElementById('heroSlideImg');
+      if (!img) return;
+      img.src = slide.img;
+      document.getElementById('heroTitleAr').textContent = slide.titleAr;
+      document.getElementById('heroTitleEn').textContent = slide.titleEn;
+      document.getElementById('heroCounter').textContent = `${heroIndex + 1} / ${appState.heroSlides.length}`;
+      const dots = document.getElementById('heroDots');
+      if (dots) {
+        dots.innerHTML = appState.heroSlides.map((_, idx) => `
+          <button onclick="goToHeroSlide(${idx})" class="h-1.5 rounded-full transition-all ${idx === heroIndex ? 'w-4 bg-amber-400' : 'w-1.5 bg-white/50'}"></button>
+        `).join('');
+      }
+    }
+
+    function nextHeroSlide() {
+      heroIndex = (heroIndex + 1) % appState.heroSlides.length;
+      updateHeroDom();
+    }
+    function prevHeroSlide() {
+      heroIndex = (heroIndex - 1 + appState.heroSlides.length) % appState.heroSlides.length;
+      updateHeroDom();
+    }
+    function goToHeroSlide(idx) {
+      heroIndex = idx;
+      updateHeroDom();
+    }
+
+    function handleGlobalSearch(q) {
+      const box = document.getElementById('globalSearchResults');
+      const term = q.trim().toLowerCase();
+      if (!term) {
+        box.classList.add('hidden');
+        box.innerHTML = '';
+        return;
+      }
+      const matches = getAllProducts().filter(p =>
+        p.titleAr.toLowerCase().includes(term) ||
+        p.titleEn.toLowerCase().includes(term) ||
+        p.id.toLowerCase().includes(term)
+      ).slice(0, 9);
+
+      box.classList.remove('hidden');
+      if (matches.length === 0) {
+        box.innerHTML = `<div class="bg-white p-3 rounded-2xl text-center text-xs text-gray-500 border">لا توجد نتائج مطابقة لـ "${q}"</div>`;
+      } else {
+        box.innerHTML = `
+          <div class="bg-white p-2.5 rounded-2xl border border-[#2f482c]/30 space-y-2">
+            <p class="text-[11px] font-bold text-[#2f482c]">نتائج البحث (${matches.length}):</p>
+            <div class="grid-3-strict">
+              ${matches.map(p => renderProductCard(p)).join('')}
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    /* -----------------------------------------------------------
+       9. STRICT 3-PER-ROW PRODUCT CARD RENDERER
+    ----------------------------------------------------------- */
+    function renderProductCard(p) {
+      const imgUrl = p.getImg ? p.getImg() : p.img;
+      return `
+        <div class="bg-white rounded-2xl overflow-hidden border border-[#eae6da] shadow-sm flex flex-col justify-between group">
+          <div onclick="openLightboxById('${p.id}')" class="relative aspect-square bg-[#e8ede6] overflow-hidden cursor-pointer">
+            <img src="${imgUrl}" alt="${p.titleAr}" loading="lazy"
+                 onerror="this.src='https://placehold.co/300x300/3f5e3b/f7f5ef?text=${encodeURIComponent(p.id)}'"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <span class="absolute top-1 right-1 bg-[#2f482c]/85 text-white text-[8px] font-bold px-1.5 py-0.5 rounded-md">${p.id}</span>
+          </div>
+          <div class="p-1.5 flex-1 flex flex-col justify-between">
+            <h4 onclick="openLightboxById('${p.id}')" class="text-[10px] font-extrabold text-[#1e2a1d] leading-tight line-clamp-2 cursor-pointer">${p.titleAr}</h4>
+            <div class="mt-1.5 pt-1 border-t border-[#f7f5ef] flex items-center justify-between gap-1">
+              <span class="text-[9px] font-bold text-[#52734d] truncate">${p.price}</span>
+              <button onclick="addToCartById('${p.id}')" title="إضافة للسلة"
+                      class="w-6 h-6 rounded-lg bg-[#2f482c] hover:bg-[#3f5e3b] text-white flex items-center justify-center text-xs font-extrabold shrink-0">
+                +
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* -----------------------------------------------------------
+       10. CATEGORY VIEW (3-ICON SUB-CATEGORIES + 3-COL GRID + ALBUMS + CUSTOM FORM)
+    ----------------------------------------------------------- */
+    function renderCategoryView(catId, activeSubId = null) {
+      const cat = CATEGORIES.find(c => c.id === catId);
+      if (!cat) return navigateHome();
+
+      const main = document.getElementById('mainContent');
+      let products = getAllProducts().filter(p => p.cat === catId);
+      if (activeSubId && activeSubId !== 'wood_200' && activeSubId !== 'fabric_200') {
+        const filtered = products.filter(p => p.sub === activeSubId);
+        if (filtered.length > 0) products = filtered;
+      }
+
+      const showWood200 = catId === 'wood_colors' && activeSubId === 'wood_200';
+      const showFabric200 = catId === 'fabrics' && activeSubId === 'fabric_200';
+
+      main.innerHTML = `
+        <div class="fade-in space-y-3">
+          <!-- Category Header with Prominent Back Button -->
+          <div class="bg-white rounded-2xl p-3 border border-[#eae6da] shadow-sm flex items-center justify-between gap-2">
+            <button onclick="${activeSubId ? `openCategory('${catId}', null)` : 'navigateHome()'}"
+                    class="bg-[#2f482c] hover:bg-[#3f5e3b] text-white px-3 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 shadow-sm shrink-0">
+              <span>→</span>
+              <span>رجوع / Back</span>
+            </button>
+            <div class="text-left">
+              <div class="flex items-center justify-end gap-1.5">
+                ${cat.badge || cat.ribbon ? `<span class="bg-red-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">NEW</span>` : ''}
+                <h2 class="text-sm font-extrabold text-[#1e2a1d]">${cat.titleAr}</h2>
+                <span class="text-base">${cat.icon}</span>
+              </div>
+              <p class="text-[10px] text-[#52734d] font-bold" dir="ltr">${cat.titleEn}</p>
+            </div>
+          </div>
+
+          <!-- 3-ICONS-PER-ROW SUB-CATEGORIES GRID -->
+          <section class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-extrabold text-[#2f482c]">الأقسام الفرعية والكتالوجات • Sub-Categories</h3>
+              ${activeSubId ? `<button onclick="openCategory('${catId}', null)" class="text-[10px] text-amber-700 font-bold underline">عرض الكل</button>` : ''}
+            </div>
+            <div class="grid-3-strict">
+              ${cat.subs.map(sub => {
+                const isSelected = activeSubId === sub.id;
+                const isAlbum = sub.id === 'wood_200' || sub.id === 'fabric_200';
+                return `
+                  <button onclick="openCategory('${catId}', '${sub.id}')"
+                          class="p-2.5 rounded-2xl border transition flex flex-col items-center justify-center text-center shadow-sm
+                          ${isSelected
+                            ? 'bg-[#2f482c] text-white border-[#2f482c]'
+                            : isAlbum
+                              ? 'bg-amber-50 text-[#1e2a1d] border-amber-400 hover:border-[#2f482c]'
+                              : 'bg-white text-[#1e2a1d] border-[#eae6da] hover:border-[#2f482c]'}">
+                    <span class="text-xl mb-1">${sub.icon}</span>
+                    <span class="text-[10px] font-extrabold leading-tight line-clamp-2">${sub.titleAr}</span>
+                    <span class="text-[8px] mt-0.5 opacity-80 line-clamp-1" dir="ltr">${sub.titleEn}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
+
+          <!-- SPECIAL VIEW A: CUSTOM DESIGN FORM (اطلب تصميمك الخاص) -->
+          ${catId === 'custom' ? renderCustomDesignForm() : ''}
+
+          <!-- SPECIAL VIEW B: 200 WOOD SWATCHES MOBILE PHOTO ALBUM -->
+          ${showWood200 ? render200WoodAlbum() : ''}
+
+          <!-- SPECIAL VIEW C: 200 FABRIC SWATCHES MOBILE PHOTO ALBUM -->
+          ${showFabric200 ? render200FabricAlbum() : ''}
+
+          <!-- STANDARD 3-COLUMN PRODUCT OFFERS GRID -->
+          ${(!showWood200 && !showFabric200) ? `
+            <section class="space-y-2 pt-1">
+              <div class="flex items-center justify-between">
+                <h3 class="text-xs font-extrabold text-[#2f482c]">
+                  ${catId === 'custom' ? 'نماذج منفذة حسب الطلب • Custom Portfolio' : 'العروض والموديلات المتوفرة • Gallery'}
+                </h3>
+                <span class="text-[10px] text-gray-500">اضغط على الصورة للتكبير والتحميل</span>
+              </div>
+              <div class="grid-3-strict">
+                ${products.map(p => renderProductCard(p)).join('')}
+              </div>
+            </section>
+          ` : ''}
+
+          <!-- Quick Shortcut Banners to 200 Swatch Albums inside Wood/Fabrics -->
+          ${(catId === 'wood_colors' && !showWood200) ? `
+            <div onclick="openCategory('wood_colors', 'wood_200')"
+                 class="cursor-pointer bg-gradient-to-l from-[#2f482c] to-[#3f5e3b] text-white p-3.5 rounded-2xl flex items-center justify-between shadow-md">
+              <div>
+                <span class="bg-amber-400 text-[#1e2a1d] text-[9px] font-extrabold px-2 py-0.5 rounded-full">ألبوم صور تفاعلي</span>
+                <h4 class="font-extrabold text-sm mt-1">معرض 200 عينة خشب • 200 Wood Swatches</h4>
+                <p class="text-[11px] text-[#d5e0d2]">تصفح 200 عينة خشب في قلب الهاتف مع إمكانية التحميل والطلب</p>
+              </div>
+              <span class="text-2xl">🖼️</span>
+            </div>
+          ` : ''}
+
+          ${(catId === 'fabrics' && !showFabric200) ? `
+            <div onclick="openCategory('fabrics', 'fabric_200')"
+                 class="cursor-pointer bg-gradient-to-l from-[#2f482c] to-[#3f5e3b] text-white p-3.5 rounded-2xl flex items-center justify-between shadow-md">
+              <div>
+                <span class="bg-amber-400 text-[#1e2a1d] text-[9px] font-extrabold px-2 py-0.5 rounded-full">ألبوم أقمشة متكامل</span>
+                <h4 class="font-extrabold text-sm mt-1">معرض 200 عينة قماش • 200 Fabric Swatches</h4>
+                <p class="text-[11px] text-[#d5e0d2]">تصفح 200 عينة قماش (منشفة، فرو، كتان، مخمل، النبك)</p>
+              </div>
+              <span class="text-2xl">🎨</span>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    /* -----------------------------------------------------------
+       11. CUSTOM DESIGN INTERACTIVE FORM (اطلب تصميمك الخاص - NEW)
+    ----------------------------------------------------------- */
+    function renderCustomDesignForm() {
+      return `
+        <section class="bg-white rounded-3xl p-4 border-2 border-[#2f482c] shadow-md space-y-3">
+          <div class="flex items-center justify-between border-b border-[#eae6da] pb-2">
+            <div>
+              <span class="bg-emerald-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">NEW • خدمة التفصيل الخاص</span>
+              <h3 class="text-sm font-extrabold text-[#1e2a1d] mt-1">صمّم قطعتك الخاصة معنا</h3>
+            </div>
+            <span class="text-2xl">📐</span>
+          </div>
+
+          <!-- Upload Reference Image -->
+          <div class="bg-[#f7f5ef] p-3 rounded-2xl border border-dashed border-[#52734d] text-center">
+            <label class="cursor-pointer block space-y-1">
+              <span class="text-xl block">📸</span>
+              <span class="text-xs font-extrabold text-[#2f482c] block">أرفق صورة التصميم أو المخطط من هاتفك</span>
+              <span class="text-[10px] text-gray-500 block">يدعم JPG, PNG, WEBP</span>
+              <input type="file" accept="image/*" onchange="handleCustomDesignPhoto(event)" class="hidden" />
+            </label>
+            <img id="customDesignPreviewImg" src="${customDesignImagePreview}" class="${customDesignImagePreview ? '' : 'hidden'} mt-2 max-h-36 mx-auto rounded-xl border shadow-sm" />
+          </div>
+
+          <!-- Measurements / Dimensions -->
+          <div class="grid grid-cols-3 gap-2">
+            <div>
+              <label class="text-[10px] font-bold text-[#2f482c] block mb-1">العرض (سم)</label>
+              <input type="text" id="custWidth" placeholder="مثال: 240" class="w-full px-2.5 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            </div>
+            <div>
+              <label class="text-[10px] font-bold text-[#2f482c] block mb-1">الارتفاع (سم)</label>
+              <input type="text" id="custHeight" placeholder="مثال: 210" class="w-full px-2.5 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            </div>
+            <div>
+              <label class="text-[10px] font-bold text-[#2f482c] block mb-1">العمق (سم)</label>
+              <input type="text" id="custDepth" placeholder="مثال: 60" class="w-full px-2.5 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            </div>
+          </div>
+
+          <!-- Material & Color Preference -->
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="text-[10px] font-bold text-[#2f482c] block mb-1">نوع الخشب / الكود</label>
+              <input type="text" id="custWood" placeholder="مثال: STARWOOD W-012" class="w-full px-2.5 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            </div>
+            <div>
+              <label class="text-[10px] font-bold text-[#2f482c] block mb-1">نوع القماش / اللون</label>
+              <input type="text" id="custFabric" placeholder="مثال: مخمل زيتوني F-004" class="w-full px-2.5 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            </div>
+          </div>
+
+          <!-- Detailed Description & Notes -->
+          <div>
+            <label class="text-[10px] font-bold text-[#2f482c] block mb-1">الوصف والملاحظات التفصيلية</label>
+            <textarea id="custNotes" rows="3" placeholder="اكتب تفاصيل التصميم المطلوب، عدد الأدراج، الإضاءة المخفية، أو عنوان التوصيل..."
+                      class="w-full px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs"></textarea>
+          </div>
+
+          <button onclick="submitCustomDesignWhatsApp()"
+                  class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 shadow-md transition">
+            <span>إرسال طلب التصميم الخاص عبر واتساب (+9613815192)</span>
+          </button>
+        </section>
+      `;
+    }
+
+    function handleCustomDesignPhoto(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        customDesignImagePreview = ev.target.result;
+        const img = document.getElementById('customDesignPreviewImg');
+        if (img) {
+          img.src = customDesignImagePreview;
+          img.classList.remove('hidden');
+        }
+        showToast('تم إرفاق صورة التصميم بنجاح');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function submitCustomDesignWhatsApp() {
+      const w = document.getElementById('custWidth')?.value || 'غير محدد';
+      const h = document.getElementById('custHeight')?.value || 'غير محدد';
+      const d = document.getElementById('custDepth')?.value || 'غير محدد';
+      const wood = document.getElementById('custWood')?.value || 'حسب الاقتراح';
+      const fabric = document.getElementById('custFabric')?.value || 'حسب الاقتراح';
+      const notes = document.getElementById('custNotes')?.value || 'لا يوجد';
+      const hasPhoto = customDesignImagePreview ? 'نعم (سأقوم بإرسال الصورة في المحادثة)' : 'لا';
+
+      const msg = [
+        'مرحباً *AK Furniture Decor* 🌿',
+        'أرغب بطلب *تصميم خاص (Custom Design)*:',
+        `• *القياسات:* العرض ${w} سم × الارتفاع ${h} سم × العمق ${d} سم`,
+        `• *الخشب المطلوب:* ${wood}`,
+        `• *القماش المطلوب:* ${fabric}`,
+        `• *صورة مرفقة:* ${hasPhoto}`,
+        `• *الوصف والملاحظات:* ${notes}`
+      ].join('\n');
+
+      window.open(`https://wa.me/${appState.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    /* -----------------------------------------------------------
+       12. 200 WOOD SWATCHES & 200 FABRIC SWATCHES MOBILE PHOTO ALBUMS
+    ----------------------------------------------------------- */
+    let woodAlbumFilter = 'ALL';
+    let woodAlbumSearch = '';
+    let fabricAlbumFilter = 'ALL';
+
+    function render200WoodAlbum() {
+      const filtered = WOOD_200_SWATCHES.filter(item => {
+        const matchBrand = woodAlbumFilter === 'ALL' || item.brand === woodAlbumFilter;
+        const matchQuery = !woodAlbumSearch ||
+          item.id.toLowerCase().includes(woodAlbumSearch.toLowerCase()) ||
+          item.titleAr.includes(woodAlbumSearch) ||
+          item.brand.toLowerCase().includes(woodAlbumSearch.toLowerCase());
+        return matchBrand && matchQuery;
+      });
+
+      return `
+        <section class="bg-white rounded-3xl p-3 border-2 border-[#2f482c] space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-sm font-extrabold text-[#2f482c]">ألبوم 200 عينة خشب • Wood Album</h3>
+              <p class="text-[10px] text-gray-500">اضغط على أي عينة للمعاينة الكاملة أو التحميل المباشر</p>
+            </div>
+            <span class="bg-[#2f482c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full">${filtered.length} / 200</span>
+          </div>
+
+          <!-- Filter & Search -->
+          <div class="flex gap-1.5">
+            <input type="text" value="${woodAlbumSearch}" oninput="woodAlbumSearch=this.value; renderCategoryView('wood_colors', 'wood_200')"
+                   placeholder="بحث بالكود W-001 أو الاسم..." class="flex-1 px-2.5 py-1.5 rounded-xl border bg-[#f7f5ef] text-xs" />
+            <select onchange="woodAlbumFilter=this.value; renderCategoryView('wood_colors', 'wood_200')"
+                    class="px-2 py-1.5 rounded-xl border bg-[#f7f5ef] text-xs font-bold text-[#2f482c]">
+              <option value="ALL">كل الماركات</option>
+              ${WOOD_BRANDS.map(b => `<option value="${b}" ${woodAlbumFilter === b ? 'selected' : ''}>${b}</option>`).join('')}
+            </select>
+          </div>
+
+          <!-- 3-Per-Row Mobile Photo Album Grid -->
+          <div class="grid-3-strict max-h-[62vh] overflow-y-auto pr-0.5">
+            ${filtered.map(sw => `
+              <div onclick="openSwatchLightbox('wood', '${sw.id}')"
+                   class="cursor-pointer rounded-xl overflow-hidden border border-[#eae6da] hover:border-[#2f482c] bg-[#f7f5ef] shadow-sm">
+                <img src="${sw.getImg()}" alt="${sw.id}" loading="lazy" class="w-full aspect-square object-cover" />
+                <div class="p-1 text-center bg-white">
+                  <p class="text-[9px] font-extrabold text-[#2f482c] truncate">${sw.id} • ${sw.brand}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function render200FabricAlbum() {
+      const filtered = FABRIC_200_SWATCHES.filter(item =>
+        fabricAlbumFilter === 'ALL' || item.fabricType === fabricAlbumFilter
+      );
+
+      return `
+        <section class="bg-white rounded-3xl p-3 border-2 border-[#2f482c] space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-sm font-extrabold text-[#2f482c]">ألبوم 200 عينة قماش • Fabric Album</h3>
+              <p class="text-[10px] text-gray-500">منشفة • فرو • كتان • مخمل • النبك</p>
+            </div>
+            <span class="bg-[#2f482c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full">${filtered.length} / 200</span>
+          </div>
+
+          <!-- Fabric Type Filter Pills -->
+          <div class="flex items-center gap-1 overflow-x-auto pb-1">
+            <button onclick="fabricAlbumFilter='ALL'; renderCategoryView('fabrics', 'fabric_200')"
+                    class="px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0 ${fabricAlbumFilter === 'ALL' ? 'bg-[#2f482c] text-white' : 'bg-[#f7f5ef] text-[#2f482c]'}">
+              الكل (200)
+            </button>
+            ${FABRIC_TYPES.map(ft => `
+              <button onclick="fabricAlbumFilter='${ft.key}'; renderCategoryView('fabrics', 'fabric_200')"
+                      class="px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0 ${fabricAlbumFilter === ft.key ? 'bg-[#2f482c] text-white' : 'bg-[#f7f5ef] text-[#2f482c]'}">
+                ${ft.ar}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- 3-Per-Row Mobile Photo Album Grid -->
+          <div class="grid-3-strict max-h-[62vh] overflow-y-auto pr-0.5">
+            ${filtered.map(sw => `
+              <div onclick="openSwatchLightbox('fabric', '${sw.id}')"
+                   class="cursor-pointer rounded-xl overflow-hidden border border-[#eae6da] hover:border-[#2f482c] bg-[#f7f5ef] shadow-sm">
+                <img src="${sw.getImg()}" alt="${sw.id}" loading="lazy" class="w-full aspect-square object-cover" />
+                <div class="p-1 text-center bg-white">
+                  <p class="text-[9px] font-extrabold text-[#2f482c] truncate">${sw.titleAr}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    /* -----------------------------------------------------------
+       13. FULL-SCREEN IMAGE LIGHTBOX & DIRECT DOWNLOAD
+    ----------------------------------------------------------- */
+    function openLightboxById(prodId) {
+      const item = getAllProducts().find(p => p.id === prodId);
+      if (!item) return;
+      showLightbox({
+        id: item.id,
+        titleAr: item.titleAr,
+        titleEn: item.titleEn,
+        catName: CATEGORIES.find(c => c.id === item.cat)?.titleAr || 'ديكورات وأثاث',
+        price: item.price,
+        desc: item.desc,
+        img: item.getImg ? item.getImg() : item.img
+      });
+    }
+
+    function openSwatchLightbox(type, swatchId) {
+      const list = type === 'wood' ? WOOD_200_SWATCHES : FABRIC_200_SWATCHES;
+      const item = list.find(s => s.id === swatchId);
+      if (!item) return;
+      showLightbox({
+        id: item.id,
+        titleAr: item.titleAr,
+        titleEn: item.titleEn,
+        catName: type === 'wood' ? 'ألوان الخشب (200 عينة)' : 'الأقمشة (200 عينة)',
+        price: item.price,
+        desc: item.desc,
+        img: item.getImg()
+      });
+    }
+
+    function showLightbox(data) {
+      activeLightboxItem = data;
+      document.getElementById('lbCodeBadge').textContent = data.id;
+      document.getElementById('lbCategory').textContent = data.catName;
+      document.getElementById('lbTitle').textContent = `${data.titleAr} — ${data.titleEn}`;
+      document.getElementById('lbPrice').textContent = data.price;
+      document.getElementById('lbDesc').textContent = data.desc;
+      document.getElementById('lbImage').src = data.img;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    function downloadLightboxImage() {
+      if (!activeLightboxItem) return;
+      const src = activeLightboxItem.img;
+      const filename = `AK-Furniture-${activeLightboxItem.id}.png`;
+
+      // If SVG data URL, render onto canvas to export crisp PNG
+      if (src.startsWith('data:image/svg+xml')) {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          canvas.width = 600;
+          canvas.height = 600;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, 600, 600);
+          const pngUrl = canvas.toDataURL('image/png');
+          triggerDownload(pngUrl, filename);
+        };
+        img.src = src;
+        showToast('جاري تحميل صورة العينة...');
+        return;
+      }
+
+      // For remote URLs, fetch blob or fallback open
+      fetch(src)
+        .then(r => r.blob())
+        .then(blob => {
+          const url = URL.createObjectURL(blob);
+          triggerDownload(url, `AK-Furniture-${activeLightboxItem.id}.jpg`);
+          setTimeout(() => URL.revokeObjectURL(url), 4000);
+          showToast('تم تحميل الصورة بنجاح');
+        })
+        .catch(() => {
+          triggerDownload(src, filename);
+          showToast('تم فتح الصورة للتحميل');
+        });
+    }
+
+    function triggerDownload(url, filename) {
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.target = '_blank';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    function addLightboxItemToCart() {
+      if (!activeLightboxItem) return;
+      addItemObjectToCart(activeLightboxItem);
+      closeLightbox();
+    }
+
+    function orderSingleItemWhatsApp() {
+      if (!activeLightboxItem) return;
+      const msg = [
+        'مرحباً *AK Furniture Decor* 🌿',
+        'أرغب بطلب هذا المنتج مباشرة:',
+        `• *الكود:* ${activeLightboxItem.id}`,
+        `• *المنتج:* ${activeLightboxItem.titleAr}`,
+        `• *القسم:* ${activeLightboxItem.catName}`,
+        `• *السعر / الحالة:* ${activeLightboxItem.price}`
+      ].join('\n');
+      window.open(`https://wa.me/${appState.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    /* -----------------------------------------------------------
+       14. SHOPPING CART & WHATSAPP CHECKOUT
+    ----------------------------------------------------------- */
+    function addToCartById(prodId) {
+      const item = getAllProducts().find(p => p.id === prodId);
+      if (!item) return;
+      addItemObjectToCart({
+        id: item.id,
+        titleAr: item.titleAr,
+        price: item.price,
+        img: item.getImg ? item.getImg() : item.img
+      });
+    }
+
+    function addItemObjectToCart(obj) {
+      const existing = cart.find(c => c.id === obj.id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id: obj.id, titleAr: obj.titleAr, price: obj.price, img: obj.img, qty: 1 });
+      saveCart();
+      showToast(`تمت إضافة "${obj.titleAr}" إلى السلة`);
+    }
+
+    function updateCartQty(idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+      renderCartView();
+    }
+
+    function renderCartView() {
+      const main = document.getElementById('mainContent');
+      main.innerHTML = `
+        <div class="fade-in space-y-3">
+          <div class="bg-white rounded-2xl p-3 border border-[#eae6da] flex items-center justify-between">
+            <button onclick="navigateHome()" class="bg-[#2f482c] text-white px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1">
+              <span>→</span>
+              <span>رجوع</span>
+            </button>
+            <h2 class="text-sm font-extrabold text-[#1e2a1d]">سلة المشتريات • Shopping Cart</h2>
+          </div>
+
+          ${cart.length === 0 ? `
+            <div class="bg-white rounded-3xl p-8 text-center border border-[#eae6da] space-y-3">
+              <span class="text-4xl block">🛒</span>
+              <h3 class="font-extrabold text-sm text-[#1e2a1d]">سلتك فارغة حالياً</h3>
+              <p class="text-xs text-gray-500">تصفح الأقسام وأضف المنتجات أو عينات الخشب والقماش إلى سلتك</p>
+              <button onclick="navigateHome()" class="bg-[#2f482c] text-white px-5 py-2.5 rounded-xl text-xs font-extrabold">
+                استعراض الأقسام
+              </button>
+            </div>
+          ` : `
+            <div class="space-y-2">
+              ${cart.map((item, idx) => `
+                <div class="bg-white rounded-2xl p-2.5 border border-[#eae6da] flex items-center justify-between gap-2.5 shadow-sm">
+                  <img src="${item.img}" alt="${item.titleAr}" class="w-14 h-14 rounded-xl object-cover bg-[#e8ede6] shrink-0" />
+                  <div class="flex-1 min-w-0">
+                    <span class="text-[10px] font-bold text-[#52734d]">${item.id}</span>
+                    <h4 class="text-xs font-extrabold text-[#1e2a1d] truncate">${item.titleAr}</h4>
+                    <p class="text-[10px] text-gray-500">${item.price}</p>
+                  </div>
+                  <div class="flex items-center gap-1.5 bg-[#f7f5ef] p-1 rounded-xl border">
+                    <button onclick="updateCartQty(${idx}, -1)" class="w-6 h-6 rounded-lg bg-white font-extrabold text-xs text-[#2f482c]">-</button>
+                    <span class="text-xs font-extrabold px-1">${item.qty}</span>
+                    <button onclick="updateCartQty(${idx}, 1)" class="w-6 h-6 rounded-lg bg-[#2f482c] font-extrabold text-xs text-white">+</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <!-- Customer Details for WhatsApp Checkout -->
+            <div class="bg-white rounded-2xl p-3.5 border border-[#eae6da] space-y-2.5">
+              <h3 class="text-xs font-extrabold text-[#2f482c]">بيانات إرسال الطلب عبر واتساب</h3>
+              <input type="text" id="cartCustName" placeholder="الاسم الكامل" class="w-full px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+              <input type="text" id="cartCustCity" placeholder="المدينة / المنطقة" class="w-full px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+              <textarea id="cartCustNotes" rows="2" placeholder="ملاحظات إضافية على الطلب..." class="w-full px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs"></textarea>
+
+              <button onclick="checkoutCartWhatsApp()"
+                      class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 shadow-md">
+                <span>إتمام الطلب عبر واتساب (+9613815192)</span>
+              </button>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function checkoutCartWhatsApp() {
+      const name = document.getElementById('cartCustName')?.value || 'عميل';
+      const city = document.getElementById('cartCustCity')?.value || 'غير محدد';
+      const notes = document.getElementById('cartCustNotes')?.value || 'لا يوجد';
+
+      const itemsLines = cart.map((c, i) => `${i + 1}. [${c.id}] ${c.titleAr} — الكمية: ${c.qty}`).join('\n');
+      const msg = [
+        'مرحباً *AK Furniture Decor* 🌿',
+        'طلب جديد من السلة:',
+        `• *الاسم:* ${name}`,
+        `• *المنطقة:* ${city}`,
+        '----------------',
+        itemsLines,
+        '----------------',
+        `• *ملاحظات:* ${notes}`
+      ].join('\n');
+
+      window.open(`https://wa.me/${appState.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    /* -----------------------------------------------------------
+       15. AUDIO-ENABLED VIDEO SHOWCASE & ADD VIDEO FEATURE
+    ----------------------------------------------------------- */
+    function renderVideosView() {
+      const main = document.getElementById('mainContent');
+      main.innerHTML = `
+        <div class="fade-in space-y-3">
+          <div class="bg-white rounded-2xl p-3 border border-[#eae6da] flex items-center justify-between">
+            <button onclick="navigateHome()" class="bg-[#2f482c] text-white px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1">
+              <span>→</span>
+              <span>رجوع</span>
+            </button>
+            <h2 class="text-sm font-extrabold text-[#1e2a1d]">معرض الفيديو بالصوت • Video Gallery</h2>
+          </div>
+
+          <!-- User/Admin Quick Add Video with Audio -->
+          <div class="bg-white rounded-2xl p-3 border border-[#eae6da] space-y-2">
+            <h3 class="text-xs font-extrabold text-[#2f482c]">+ إضافة فيديو بالصوت إلى الموقع</h3>
+            <input type="text" id="publicVidTitle" placeholder="عنوان الفيديو..." class="w-full px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+            <div class="flex gap-1.5">
+              <input type="url" id="publicVidUrl" dir="ltr" placeholder="رابط فيديو MP4 مباشر..." class="flex-1 px-3 py-2 rounded-xl border bg-[#f7f5ef] text-xs" />
+              <label class="bg-[#e8ede6] text-[#2f482c] border border-[#52734d] px-3 py-2 rounded-xl text-xs font-bold cursor-pointer shrink-0">
+                📁 ملف فيديو
+                <input type="file" accept="video/*" onchange="handleLocalVideoUpload(event)" class="hidden" />
+              </label>
+            </div>
+            <button onclick="addPublicVideo()" class="w-full bg-[#2f482c] hover:bg-[#3f5e3b] text-white py-2 rounded-xl text-xs font-extrabold">
+              نشر الفيديو بالصوت
+            </button>
+          </div>
+
+          <!-- Videos List with Native Audio Controls -->
+          <div class="space-y-3">
+            ${appState.videos.map(v => `
+              <div class="bg-white rounded-2xl overflow-hidden border border-[#eae6da] shadow-sm">
+                <video src="${v.url}" controls playsinline preload="metadata" class="w-full max-h-64 bg-black"></video>
+                <div class="p-3 flex items-center justify-between gap-2">
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#1e2a1d]">${v.title}</h4>
+                    <p class="text-[10px] text-[#52734d]">🔊 يدعم التشغيل بالصوت الكامل</p>
+                  </div>
+                  <a href="https://wa.me/${appState.whatsapp}?text=${encodeURIComponent('استفسار بخصوص الفيديو: ' + v.title)}" target="_blank"
+                     class="bg-emerald-600 text-white px-3 py-1.5 rounded-xl text-[11px] font-bold shrink-0">
+                    اطلب التصميم
+                  </a>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function addPublicVideo() {
+      const title = document.getElementById('publicVidTitle')?.value.trim() || 'فيديو جديد — AK Furniture Decor';
+      const url = document.getElementById('publicVidUrl')?.value.trim();
+      if (!url) {
+        showToast('يرجى إدخال رابط الفيديو أو اختيار ملف فيديو');
+        return;
+      }
+      appState.videos.unshift({ id: 'vid-' + Date.now(), title, url, duration: 'HD' });
+      saveState();
+      renderVideosView();
+      showToast('تمت إضافة الفيديو بالصوت بنجاح');
+    }
+
+    function handleLocalVideoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const blobUrl = URL.createObjectURL(file);
+      const title = document.getElementById('publicVidTitle')?.value.trim() || file.name;
+      appState.videos.unshift({ id: 'vid-' + Date.now(), title, url: blobUrl, duration: 'Local' });
+      renderVideosView();
+      showToast('تم تحميل الفيديو بالصوت وتشغيله في المعرض');
+    }
+
+    /* -----------------------------------------------------------
+       16. REAL 100% SCANNABLE QR CODE GENERATOR & EXPORTER
+    ----------------------------------------------------------- */
+    function openQrModal() {
+      document.getElementById('qrModal').classList.remove('hidden');
+      const input = document.getElementById('qrUrlInput');
+      input.value = appState.qrUrl;
+      renderScannableQr(appState.qrUrl);
+    }
+
+    function closeQrModal() {
+      document.getElementById('qrModal').classList.add('hidden');
+    }
+
+    function updateQrUrl() {
+      const val = document.getElementById('qrUrlInput').value.trim();
+      if (!val) {
+        showToast('يرجى إدخال رابط صحيح');
+        return;
+      }
+      appState.qrUrl = val;
+      saveState();
+      renderScannableQr(val);
+      showToast('تم تحديث الباركود والرابط بنجاح 100%');
+    }
+
+    function renderScannableQr(targetUrl) {
+      const container = document.getElementById('qrContainer');
+      container.innerHTML = '';
+
+      if (typeof QRCode !== 'undefined') {
+        new QRCode(container, {
+          text: targetUrl,
+          width: 200,
+          height: 200,
+          colorDark: '#2f482c',
+          colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      } else {
+        // Fallback QR API image if CDN blocked offline
+        const img = document.createElement('img');
+        img.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=2f482c&data=${encodeURIComponent(targetUrl)}`;
+        img.alt = 'QR Code';
+        img.width = 200;
+        img.height = 200;
+        container.appendChild(img);
+      }
+    }
+
+    function downloadQrCodePng() {
+      const canvas = document.querySelector('#qrContainer canvas');
+      const img = document.querySelector('#qrContainer img');
+      if (canvas) {
+        triggerDownload(canvas.toDataURL('image/png'), 'AK-Furniture-Decor-QR.png');
+        showToast('تم تحميل الباركود PNG');
+      } else if (img && img.src) {
+        triggerDownload(img.src, 'AK-Furniture-Decor-QR.png');
+        showToast('تم تحميل الباركود');
+      }
+    }
+
+    function copyQrLink() {
+      const input = document.getElementById('qrUrlInput');
+      input.select();
+      document.execCommand('copy');
+      showToast('تم نسخ رابط الموقع بنجاح');
+    }
+
+    /* -----------------------------------------------------------
+       17. ADMIN CMS (abokarim34 / abukarim667 / 6678 / 5576) & EXPORT
+    ----------------------------------------------------------- */
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+      const select = document.getElementById('cmsCatSelect');
+      if (select && select.options.length === 0) {
+        select.innerHTML = CATEGORIES.map(c => `<option value="${c.id}">${c.titleAr} (${c.titleEn})</option>`).join('');
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+    }
+
+    function authenticateAdmin() {
+      const u = document.getElementById('adminUserInput').value.trim();
+      const p = document.getElementById('adminPassInput').value.trim();
+      const pin1 = document.getElementById('adminPin1Input').value.trim();
+      const pin2 = document.getElementById('adminPin2Input').value.trim();
+
+      const validPins = (pin1 === '6678' && pin2 === '5576') || (pin1 === '5576' && pin2 === '6678');
+
+      if (u === 'abokarim34' && p === 'abukarim667' && validPins) {
+        document.getElementById('adminLoginError').classList.add('hidden');
+        document.getElementById('adminLoginBox').classList.add('hidden');
+        document.getElementById('adminWorkspace').classList.remove('hidden');
+        renderCmsProductList();
+        showToast('أهلاً بك في لوحة الإدارة');
+      } else {
+        document.getElementById('adminLoginError').classList.remove('hidden');
+      }
+    }
+
+    function handleCmsImageUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        cmsUploadedImageBase64 = ev.target.result;
+        showToast('تم تجهيز الصورة المرفوعة');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function cmsAddProduct() {
+      const cat = document.getElementById('cmsCatSelect').value;
+      const price = document.getElementById('cmsProdPrice').value.trim() || 'حسب القياس';
+      const titleAr = document.getElementById('cmsProdTitleAr').value.trim();
+      const titleEn = document.getElementById('cmsProdTitleEn').value.trim() || 'AK Exclusive';
+      const urlInput = document.getElementById('cmsProdImgUrl').value.trim();
+      const img = cmsUploadedImageBase64 || urlInput || 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80';
+
+      if (!titleAr) {
+        showToast('يرجى إدخال اسم المنتج بالعربية');
+        return;
+      }
+
+      const newProd = {
+        id: 'AK-' + Math.floor(1000 + Math.random() * 9000),
+        cat,
+        sub: 'all',
+        titleAr,
+        titleEn,
+        price,
+        img,
+        desc: 'تصميم حصري مضاف من إدارة AK Furniture Decor.'
+      };
+
+      appState.customProducts.unshift(newProd);
+      saveState();
+      cmsUploadedImageBase64 = '';
+      document.getElementById('cmsProdTitleAr').value = '';
+      document.getElementById('cmsProdTitleEn').value = '';
+      document.getElementById('cmsProdImgUrl').value = '';
+      renderCmsProductList();
+      if (currentView.name === 'home') renderHomeView();
+      showToast('تم إضافة المنتج بنجاح');
+    }
+
+    function cmsAddVideo() {
+      const title = document.getElementById('cmsVideoTitle').value.trim();
+      const url = document.getElementById('cmsVideoUrl').value.trim();
+      if (!title || !url) {
+        showToast('يرجى إدخال عنوان ورابط الفيديو');
+        return;
+      }
+      appState.videos.unshift({ id: 'vid-' + Date.now(), title, url, duration: 'HD' });
+      saveState();
+      document.getElementById('cmsVideoTitle').value = '';
+      document.getElementById('cmsVideoUrl').value = '';
+      showToast('تمت إضافة الفيديو بالصوت بنجاح');
+    }
+
+    function renderCmsProductList() {
+      const list = document.getElementById('cmsProductList');
+      if (!list) return;
+      if (appState.customProducts.length === 0) {
+        list.innerHTML = '<p class="text-[11px] text-gray-400 py-2 text-center">لا توجد منتجات مخصصة مضافة بعد</p>';
+        return;
+      }
+      list.innerHTML = appState.customProducts.map((p, idx) => `
+        <div class="py-1.5 flex items-center justify-between gap-2">
+          <span class="truncate font-bold">${p.id} — ${p.titleAr}</span>
+          <button onclick="cmsDeleteProduct(${idx})" class="text-red-600 font-bold text-[11px] shrink-0">حذف</button>
+        </div>
+      `).join('');
+    }
+
+    function cmsDeleteProduct(idx) {
+      appState.customProducts.splice(idx, 1);
+      saveState();
+      renderCmsProductList();
+      if (currentView.name === 'home') renderHomeView();
+      showToast('تم حذف المنتج');
+    }
+
+    function resetStoreToDefaults() {
+      appState = structuredClone(DEFAULT_STATE);
+      saveState();
+      renderCmsProductList();
+      navigateHome();
+      showToast('تمت استعادة الإعدادات الافتراضية');
+    }
+
+    function exportStandaloneHtml() {
+      // Serialize current appState into a standalone downloadable index.html
+      let htmlSource = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const serializedState = JSON.stringify(appState);
+      htmlSource = htmlSource.replace(
+        "JSON.parse(localStorage.getItem('ak_furniture_state_v1') || 'null') || structuredClone(DEFAULT_STATE)",
+        serializedState
+      );
+      const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      triggerDownload(url, 'index.html');
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      showToast('تم تصدير ملف index.html المستقل بنجاح!');
+    }
+
+    /* -----------------------------------------------------------
+       18. INITIALIZE ON WINDOW LOAD
+    ----------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      updateCartBadge();
+      renderHomeView();
+    });
+  </script>
+</body>
+</html>
